@@ -1,0 +1,10 @@
+item,unit,rate_usd,billing_type,verified_date,notes
+LC Phone Local Number (US/CA),per_number_per_month,1.15,recurring_wallet,2026-12-13,Billed from prepaid wallet
+LC Phone SMS Segment (US/CA),per_segment,0.00747,usage_wallet,2026-12-13,Sent and received segments plus carrier fees; emojis halve segment length to 70 chars
+LC Phone Outbound Voice (US/CA),per_minute,0.0166,usage_wallet,2026-12-13,Billed per minute from wallet
+LC Phone Inbound Voice (US/CA),per_minute,0.01165,usage_wallet,2026-12-13,Billed per minute from wallet
+A2P 10DLC Brand Registration (Low Volume),one_time,22.50,carrier_pass_through,2026-12-13,Required for US business SMS deliverability plus small monthly campaign fee
+LC Email Standard Send,per_1000_emails,0.675,usage_wallet,2026-12-13,Across all plans; rebilling at cost on Unlimited or with markup on Pro
+LC Email Automated Domain Warm-Up,per_1000_emails,0.59,usage_wallet,2026-12-13,Added to standard $0.675 send rate ($1.265/1k combined)
+Built-in AI Assistants,included,0.00,fair_use,2026-12-13,Content/funnel/workflow assistants included on Starter/Unlimited/Pro
+Voice AI Autonomous Agent,per_minute,0.045,usage_wallet,2026-12-13,Plus model token and telephony costs or flat AI Employee sub-account plan ($50-$97+/mo)
