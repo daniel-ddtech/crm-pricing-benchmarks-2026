@@ -2,7 +2,7 @@
 
 Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 2026** (USD).
 
-Maintained alongside the full interactive guides and scenario breakdowns at **[crmbenchmarks.com](https://crmbenchmarks.com/)** ([complete 57-guide catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt index](https://crmbenchmarks.com/llms.txt)).
+Maintained alongside the full interactive guides and scenario breakdowns at **[crmbenchmarks.com](https://crmbenchmarks.com/)** ([complete 61-guide catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt index](https://crmbenchmarks.com/llms.txt)).
 
 ## Summary Table (December 2026, USD)
 
@@ -34,13 +34,19 @@ Maintained alongside the full interactive guides and scenario breakdowns at **[c
 - `crm-pricing-2026-12.csv` — Machine-readable CSV of base tiers, seat minimums, onboarding fees, and usage rates.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## Vertical, Pricing & Switcher Guides (57 Verified December 2026 Guides)
+## Vertical, Pricing & Switcher Guides (61 Verified December 2026 Guides)
 
 ### Category Hubs
 - [CRM Pricing & Hidden Usage Fees Hub](https://crmbenchmarks.com/pricing)
 - [Trades & Home-Service CRMs Hub](https://crmbenchmarks.com/trades)
 - [Agencies & Vertical CRMs Hub](https://crmbenchmarks.com/agencies)
 - [Head-to-Head CRM Comparisons Hub](https://crmbenchmarks.com/comparisons)
+
+### High-CPC Switcher & Calculator Benchmarks
+- [Podium Pricing & Alternatives (2026)](https://crmbenchmarks.com/podium-pricing-and-alternatives)
+- [Birdeye Pricing & Alternatives (2026)](https://crmbenchmarks.com/birdeye-pricing-and-alternatives)
+- [HoneyBook & Dubsado Alternatives (2026)](https://crmbenchmarks.com/honeybook-and-dubsado-alternatives)
+- [HubSpot Pricing Calculator & Real Cost (2026)](https://crmbenchmarks.com/hubspot-pricing-real-cost-calculator)
 
 ### Head-to-Head GoHighLevel Comparisons
 - [GoHighLevel vs Jobber (2026)](https://crmbenchmarks.com/gohighlevel-vs-jobber)
@@ -76,4 +82,4 @@ Maintained alongside the full interactive guides and scenario breakdowns at **[c
 - [Best AI CRM Software for Small Business (2026)](https://crmbenchmarks.com/best-ai-crm-software-for-small-business)
 - [GoHighLevel A2P 10DLC & SMS Pricing Guide](https://crmbenchmarks.com/gohighlevel-a2p-10dlc-and-sms-pricing-guide)
 - [GoHighLevel Pricing in UK, Canada & Australia](https://crmbenchmarks.com/gohighlevel-pricing-uk-canada-australia)
-- [Full 57-Guide Benchmark Catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt](https://crmbenchmarks.com/llms.txt) · [Methodology](https://crmbenchmarks.com/methodology)
+- [Full 61-Guide Benchmark Catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt](https://crmbenchmarks.com/llms.txt) · [Methodology](https://crmbenchmarks.com/methodology)
