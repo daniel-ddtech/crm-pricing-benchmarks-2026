@@ -2,7 +2,7 @@
 
 Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 2026** (USD).
 
-Maintained alongside the full interactive guides and scenario breakdowns at **[crmbenchmarks.com](https://crmbenchmarks.com/)** ([complete catalog](https://crmbenchmarks.com/catalog)).
+Maintained alongside the full interactive guides and scenario breakdowns at **[crmbenchmarks.com](https://crmbenchmarks.com/)** ([complete 47-guide catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt index](https://crmbenchmarks.com/llms.txt)).
 
 ## Summary Table (December 2026, USD)
 
@@ -34,10 +34,29 @@ Maintained alongside the full interactive guides and scenario breakdowns at **[c
 - `crm-pricing-2026-12.csv` — Machine-readable CSV of base tiers, seat minimums, onboarding fees, and usage rates.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## Vertical & Total-Cost Guides
+## Vertical, Pricing & Switcher Guides (47 Verified December 2026 Guides)
 
+### Category Hubs
+- [CRM Pricing & Hidden Usage Fees Hub](https://crmbenchmarks.com/pricing)
+- [Trades & Home-Service CRMs Hub](https://crmbenchmarks.com/trades)
+- [Agencies & Vertical CRMs Hub](https://crmbenchmarks.com/agencies)
+- [Head-to-Head CRM Comparisons Hub](https://crmbenchmarks.com/comparisons)
+
+### Highlighted Benchmarks
+- [Best CRM for Small Business (2026)](https://crmbenchmarks.com/best-crm-for-small-business)
+- [Best All-in-One CRM (2026)](https://crmbenchmarks.com/best-all-in-one-crm)
+- [Best GoHighLevel Alternatives (2026)](https://crmbenchmarks.com/gohighlevel-alternatives)
+- [Best HubSpot Alternatives for Small Business (2026)](https://crmbenchmarks.com/hubspot-alternatives-for-small-business)
+- [GoHighLevel SaaS Mode Pricing ($497 Pro & Add-Ons)](https://crmbenchmarks.com/gohighlevel-saas-mode-pricing)
 - [Best White-Label CRM for Marketing Agencies (2026)](https://crmbenchmarks.com/best-white-label-crm-for-marketing-agencies)
 - [Best Roofing CRM Software (2026)](https://crmbenchmarks.com/best-crm-for-roofers)
+- [Best CRM for Electricians (2026)](https://crmbenchmarks.com/best-crm-for-electricians)
+- [Best Landscaping & Lawn Care CRM (2026)](https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care)
+- [Best Pest Control CRM Software (2026)](https://crmbenchmarks.com/best-crm-for-pest-control)
+- [Best Moving Company CRM (2026)](https://crmbenchmarks.com/best-crm-for-moving-companies)
+- [Best Property Management CRM (2026)](https://crmbenchmarks.com/best-crm-for-property-management)
+- [Best Accounting & Bookkeeping Firm CRM (2026)](https://crmbenchmarks.com/best-crm-for-accounting-and-bookkeeping-firms)
+- [Best Recruitment Agency CRM (2026)](https://crmbenchmarks.com/best-crm-for-recruitment-agencies)
 - [Best Jobber & ServiceTitan Alternatives (2026)](https://crmbenchmarks.com/jobber-and-servicetitan-alternatives)
 - [Best CRM for Insurance Agents (2026)](https://crmbenchmarks.com/best-crm-for-insurance-agents)
 - [Best CRM for Mortgage Brokers (2026)](https://crmbenchmarks.com/best-crm-for-mortgage-brokers)
@@ -45,4 +64,4 @@ Maintained alongside the full interactive guides and scenario breakdowns at **[c
 - [Best AI CRM Software for Small Business (2026)](https://crmbenchmarks.com/best-ai-crm-software-for-small-business)
 - [GoHighLevel A2P 10DLC & SMS Pricing Guide](https://crmbenchmarks.com/gohighlevel-a2p-10dlc-and-sms-pricing-guide)
 - [GoHighLevel Pricing in UK, Canada & Australia](https://crmbenchmarks.com/gohighlevel-pricing-uk-canada-australia)
-- [Full 35-Guide Benchmark Catalog](https://crmbenchmarks.com/catalog) · [Methodology](https://crmbenchmarks.com/methodology)
+- [Full 47-Guide Benchmark Catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt](https://crmbenchmarks.com/llms.txt) · [Methodology](https://crmbenchmarks.com/methodology)
