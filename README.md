@@ -2,7 +2,8 @@
 
 Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 15, 2026** (USD) — covering **84 CRM & field-service platforms** and **111 verified total-cost guides**.
 
-Maintained alongside the interactive cost calculator and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
+Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
+- **[84-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
 - [Complete 111-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)

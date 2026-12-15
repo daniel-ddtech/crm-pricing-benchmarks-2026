@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-15",
   "currency": "USD",
-  "source": "https://crmbenchmarks.com/",
+  "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
   "platformCount": 84,
   "platforms": [
