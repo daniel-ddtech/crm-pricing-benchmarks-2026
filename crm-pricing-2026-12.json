@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 62,
+  "platformCount": 65,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -72,7 +72,7 @@
     },
     {
       "platform": "Jobber",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "29",
       "mid_tier_monthly_usd": "149",
@@ -81,11 +81,11 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "grow_tier_only",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-contractors"
+      "guide_url": "https://crmbenchmarks.com/jobber-pricing-real-monthly-cost"
     },
     {
       "platform": "Housecall Pro",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "59",
       "mid_tier_monthly_usd": "149",
@@ -94,11 +94,11 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "limited_addon",
-      "guide_url": "https://crmbenchmarks.com/best-plumbing-crm-software"
+      "guide_url": "https://crmbenchmarks.com/housecall-pro-pricing-real-monthly-cost"
     },
     {
       "platform": "ServiceTitan",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "245",
       "mid_tier_monthly_usd": "320",
@@ -107,11 +107,11 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "5000",
       "native_2way_sms": "enterprise_addon",
-      "guide_url": "https://crmbenchmarks.com/best-hvac-crm-software"
+      "guide_url": "https://crmbenchmarks.com/servicetitan-pricing-real-cost-small-contractors"
     },
     {
       "platform": "Follow Up Boss",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "69",
       "mid_tier_monthly_usd": "499",
@@ -120,7 +120,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon_dialer",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-real-estate-agents"
+      "guide_url": "https://crmbenchmarks.com/follow-up-boss-pricing-and-alternatives"
     },
     {
       "platform": "Vendasta",
@@ -228,16 +228,16 @@
     },
     {
       "platform": "Mindbody",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "79",
-      "mid_tier_monthly_usd": "199",
-      "upper_tier_monthly_usd": "399",
+      "mid_tier_monthly_usd": "259",
+      "upper_tier_monthly_usd": "699",
       "pricing_model": "per_location_quote",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "higher_tier_addon",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-gyms-and-fitness-studios"
+      "guide_url": "https://crmbenchmarks.com/mindbody-pricing-and-alternatives"
     },
     {
       "platform": "Clio",
@@ -280,7 +280,7 @@
     },
     {
       "platform": "Workiz",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "225",
       "mid_tier_monthly_usd": "275",
@@ -289,11 +289,11 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "builtin_phone",
-      "guide_url": "https://crmbenchmarks.com/best-plumbing-crm-software"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-workiz"
     },
     {
       "platform": "ServiceM8",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "0",
       "mid_tier_monthly_usd": "79",
@@ -302,11 +302,11 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "yes_builtin",
-      "guide_url": "https://crmbenchmarks.com/jobber-and-servicetitan-alternatives"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-servicem8"
     },
     {
       "platform": "JobNimbus",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "99",
       "mid_tier_monthly_usd": "199",
@@ -315,20 +315,20 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon_comms",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-roofers"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-jobnimbus"
     },
     {
       "platform": "AccuLynx",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
-      "entry_tier_monthly_usd": "150",
-      "mid_tier_monthly_usd": "175",
-      "upper_tier_monthly_usd": "200",
+      "entry_tier_monthly_usd": "250",
+      "mid_tier_monthly_usd": "350",
+      "upper_tier_monthly_usd": "500",
       "pricing_model": "quote_per_user",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-roofers"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-acculynx"
     },
     {
       "platform": "AgencyZoom",
@@ -810,6 +810,45 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "chat_and_voice_ai",
       "guide_url": "https://crmbenchmarks.com/best-ai-crm-software-for-small-business"
+    },
+    {
+      "platform": "Vagaro",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "24",
+      "mid_tier_monthly_usd": "64",
+      "upper_tier_monthly_usd": "84",
+      "pricing_model": "per_bookable_calendar_plus_addons",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "20_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-vagaro"
+    },
+    {
+      "platform": "Ontraport",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "79",
+      "mid_tier_monthly_usd": "297",
+      "upper_tier_monthly_usd": "497",
+      "pricing_model": "tier_plus_seats_and_contact_blocks",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_blocks",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-ontraport"
+    },
+    {
+      "platform": "BoldTrail (kvCORE)",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "400",
+      "mid_tier_monthly_usd": "500",
+      "upper_tier_monthly_usd": "999",
+      "pricing_model": "quote_solo_or_team",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "yes_smart_campaigns",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-boldtrail-kvcore"
     }
   ]
 }
