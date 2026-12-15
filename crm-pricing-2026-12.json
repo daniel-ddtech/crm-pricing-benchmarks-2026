@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 84,
+  "platformCount": 96,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -332,7 +332,7 @@
     },
     {
       "platform": "AgencyZoom",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "149",
       "mid_tier_monthly_usd": "199",
@@ -341,7 +341,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "yes_pc_insurance",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-insurance-agents"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-agencyzoom"
     },
     {
       "platform": "Better Agency",
@@ -467,11 +467,11 @@
       "entry_tier_monthly_usd": "89",
       "mid_tier_monthly_usd": "179",
       "upper_tier_monthly_usd": "299",
-      "pricing_model": "base_plus_per_user",
+      "pricing_model": "quote_base_plus_per_user",
       "seat_minimum": "1",
-      "mandatory_onboarding_usd": "0",
+      "mandatory_onboarding_usd": "250",
       "native_2way_sms": "addon",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-electricians"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-fieldpulse"
     },
     {
       "platform": "SmartMoving",
@@ -796,7 +796,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon_sessions",
-      "guide_url": "https://crmbenchmarks.com/best-ai-crm-software-for-small-business"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-freshsales"
     },
     {
       "platform": "Intercom Fin",
@@ -1096,6 +1096,162 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-insightly"
+    },
+    {
+      "platform": "Thryv",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "99",
+      "mid_tier_monthly_usd": "399",
+      "upper_tier_monthly_usd": "799",
+      "pricing_model": "flat_smb_bundles",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "yes_inbox",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-thryv"
+    },
+    {
+      "platform": "Lofty (Chime)",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "449",
+      "mid_tier_monthly_usd": "700",
+      "upper_tier_monthly_usd": "1500",
+      "pricing_model": "quote_solo_or_team",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "299",
+      "native_2way_sms": "yes_ai_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-lofty-chime"
+    },
+    {
+      "platform": "Lone Wolf Relationships (LionDesk)",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "49",
+      "mid_tier_monthly_usd": "99",
+      "upper_tier_monthly_usd": "149",
+      "pricing_model": "per_user_real_estate_migration",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "yes_sms_credits",
+      "guide_url": "https://crmbenchmarks.com/liondesk-alternatives-and-migration-guide"
+    },
+    {
+      "platform": "Mangomint",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "120",
+      "mid_tier_monthly_usd": "170",
+      "upper_tier_monthly_usd": "375",
+      "pricing_model": "location_plus_per_user_and_sms",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_70_per_line",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-mangomint"
+    },
+    {
+      "platform": "NexHealth",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "350",
+      "mid_tier_monthly_usd": "550",
+      "upper_tier_monthly_usd": "900",
+      "pricing_model": "quote_modular_practice",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "yes_patient_messaging",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-nexhealth"
+    },
+    {
+      "platform": "NiceJob",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "95",
+      "mid_tier_monthly_usd": "135",
+      "upper_tier_monthly_usd": "135",
+      "pricing_model": "flat_reviews_only",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "review_invites_only",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-nicejob"
+    },
+    {
+      "platform": "ManyChat",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "17",
+      "mid_tier_monthly_usd": "39",
+      "upper_tier_monthly_usd": "199",
+      "pricing_model": "active_contact_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "meta_dm_and_sms_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-manychat"
+    },
+    {
+      "platform": "Kit (ConvertKit)",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "39",
+      "mid_tier_monthly_usd": "79",
+      "upper_tier_monthly_usd": "199",
+      "pricing_model": "subscriber_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-kit-and-flodesk"
+    },
+    {
+      "platform": "Flodesk",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "46",
+      "mid_tier_monthly_usd": "99",
+      "upper_tier_monthly_usd": "99",
+      "pricing_model": "flat_email_and_checkout",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-kit-and-flodesk"
+    },
+    {
+      "platform": "Less Annoying CRM",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "15",
+      "mid_tier_monthly_usd": "15",
+      "upper_tier_monthly_usd": "15",
+      "pricing_model": "flat_per_user_single_tier",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-less-annoying-crm"
+    },
+    {
+      "platform": "Fergus",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "53",
+      "mid_tier_monthly_usd": "77",
+      "upper_tier_monthly_usd": "150",
+      "pricing_model": "per_user_trade_nz_au_uk",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_job_texts",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-tradies-new-zealand"
+    },
+    {
+      "platform": "Scorpion Marketing",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "500",
+      "mid_tier_monthly_usd": "1500",
+      "upper_tier_monthly_usd": "2500",
+      "pricing_model": "quote_12mo_agency_retainer",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "1000",
+      "native_2way_sms": "managed_agency_inbox",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing"
     }
   ]
 }
