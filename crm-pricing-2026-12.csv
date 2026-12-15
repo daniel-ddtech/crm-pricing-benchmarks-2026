@@ -69,3 +69,7 @@ Mailchimp,2026-12-15,USD,110,135,350,contact_tiers_10k_example,1,0,addon_credits
 Klaviyo,2026-12-15,USD,150,195,450,active_profile_tiers_10k_example,1,0,credit_bundles,https://crmbenchmarks.com/gohighlevel-vs-klaviyo
 Calendly,2026-12-15,USD,0,10,16,per_seat_annual,1,0,basic_reminders_only,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
 Acuity Scheduling,2026-12-15,USD,16,27,49,calendar_count_tiers_annual,1,0,one_way_reminders,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
+Tradify,2026-12-15,USD,47,51,61,per_user_trade_app,1,0,basic_job_texts,https://crmbenchmarks.com/gohighlevel-vs-tradify
+Simpro,2026-12-15,USD,150,225,300,quote_per_user_enterprise,1,5000,addon,https://crmbenchmarks.com/gohighlevel-vs-simpro
+Brevo,2026-12-15,USD,9,18,499,email_volume_and_pro_tier,1,0,prepaid_credits,https://crmbenchmarks.com/gohighlevel-vs-brevo
+Capsule CRM,2026-12-15,USD,18,36,72,per_user_annual,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-capsule-crm

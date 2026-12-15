@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 70,
+  "platformCount": 74,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -914,6 +914,58 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "one_way_reminders",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity"
+    },
+    {
+      "platform": "Tradify",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "47",
+      "mid_tier_monthly_usd": "51",
+      "upper_tier_monthly_usd": "61",
+      "pricing_model": "per_user_trade_app",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_job_texts",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-tradify"
+    },
+    {
+      "platform": "Simpro",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "150",
+      "mid_tier_monthly_usd": "225",
+      "upper_tier_monthly_usd": "300",
+      "pricing_model": "quote_per_user_enterprise",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "5000",
+      "native_2way_sms": "addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-simpro"
+    },
+    {
+      "platform": "Brevo",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "9",
+      "mid_tier_monthly_usd": "18",
+      "upper_tier_monthly_usd": "499",
+      "pricing_model": "email_volume_and_pro_tier",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "prepaid_credits",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-brevo"
+    },
+    {
+      "platform": "Capsule CRM",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "18",
+      "mid_tier_monthly_usd": "36",
+      "upper_tier_monthly_usd": "72",
+      "pricing_model": "per_user_annual",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-capsule-crm"
     }
   ]
 }
