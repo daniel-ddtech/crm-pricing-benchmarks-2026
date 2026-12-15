@@ -1,19 +1,19 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 15, 2026** (USD) — covering **74 CRM & field-service platforms** and **101 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 15, 2026** (USD) — covering **84 CRM & field-service platforms** and **111 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- [Complete 101-Guide Catalog](https://crmbenchmarks.com/catalog)
+- [Complete 111-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
 ## Machine-Readable Data Files
 
-- `crm-pricing-2026-12.csv` — CSV of 74 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
-- `crm-pricing-2026-12.json` — Structured JSON export of the same 74-platform dataset.
+- `crm-pricing-2026-12.csv` — CSV of 84 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
+- `crm-pricing-2026-12.json` — Structured JSON export of the same 84-platform dataset.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## All 74 Verified CRM Platforms (December 2026, USD)
+## All 84 Verified CRM Platforms (December 2026, USD)
 
 | Platform | Entry Tier | Mid Tier | Upper Tier | Pricing Model & Setup Fees | Deep-Dive Benchmark |
 |---|---:|---:|---:|---|---|
@@ -91,10 +91,20 @@ Maintained alongside the interactive cost calculator and full guides at **[crmbe
 | **Simpro** | $150/mo | $225/mo | $300/mo | `quote_per_user_enterprise` (min 1 seat, $5000 setup) | [GoHighLevel vs Simpro (2026)](https://crmbenchmarks.com/gohighlevel-vs-simpro) |
 | **Brevo** | $9/mo | $18/mo | $499/mo | `email_volume_and_pro_tier` (min 1 seat, $0 setup) | [GoHighLevel vs Brevo (2026)](https://crmbenchmarks.com/gohighlevel-vs-brevo) |
 | **Capsule CRM** | $18/mo | $36/mo | $72/mo | `per_user_annual` (min 1 seat, $0 setup) | [GoHighLevel vs Capsule CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-capsule-crm) |
+| **Skool** | $9/mo | $99/mo | $99/mo | `per_group_plus_tx_fee` (min 1 seat, $0 setup) | [GoHighLevel vs Skool & Circle (2026)](https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle) |
+| **Circle.so** | $89/mo | $199/mo | $419/mo | `tier_plus_05_to_2pct_fee` (min 1 seat, $0 setup) | [GoHighLevel vs Skool & Circle (2026)](https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle) |
+| **Teachable** | $29/mo | $69/mo | $150/mo | `course_tiers_plus_entry_fees` (min 1 seat, $0 setup) | [GoHighLevel vs Teachable (2026)](https://crmbenchmarks.com/gohighlevel-vs-teachable) |
+| **Copper CRM** | $9/mo | $59/mo | $99/mo | `per_seat_with_contact_caps` (min 1 seat, $0 setup) | [GoHighLevel vs Copper CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-copper-crm) |
+| **Nutshell CRM** | $13/mo | $42/mo | $79/mo | `per_seat_plus_marketing_addons` (min 1 seat, $0 setup) | [GoHighLevel vs Nutshell CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-nutshell-crm) |
+| **Bitrix24** | $49/mo | $99/mo | $199/mo | `flat_user_cap_bundles` (min 1 seat, $0 setup) | [GoHighLevel vs Bitrix24 (2026)](https://crmbenchmarks.com/gohighlevel-vs-bitrix24) |
+| **Zenoti** | $225/mo | $350/mo | $500/mo | `per_location_quote` (min 1 seat, $2000 setup) | [GoHighLevel vs Zenoti (2026)](https://crmbenchmarks.com/gohighlevel-vs-zenoti) |
+| **Clio Grow / Elite** | $59/mo | $149/mo | $199/mo | `per_user_legal_suite` (min 1 seat, $0 setup) | [GoHighLevel vs Clio Grow (2026)](https://crmbenchmarks.com/gohighlevel-vs-clio-grow) |
+| **PandaDoc** | $19/mo | $49/mo | $65/mo | `per_seat_proposals` (min 1 seat, $0 setup) | [GoHighLevel vs PandaDoc (2026)](https://crmbenchmarks.com/gohighlevel-vs-pandadoc) |
+| **Insightly** | $29/mo | $49/mo | $99/mo | `per_seat_annual_upfront` (min 1 seat, $0 setup) | [GoHighLevel vs Insightly (2026)](https://crmbenchmarks.com/gohighlevel-vs-insightly) |
 
 ---
 
-## Complete Directory of 101 Verified Guides
+## Complete Directory of 111 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
 - [GHL A2P 10DLC & SMS Fees](https://crmbenchmarks.com/gohighlevel-a2p-10dlc-and-sms-pricing-guide) — Exact per-segment SMS math, A2P 10DLC carrier registration costs, and monthly spend scenarios.
@@ -158,6 +168,16 @@ Maintained alongside the interactive cost calculator and full guides at **[crmbe
 - [Best CRM for Coaches & Consultants](https://crmbenchmarks.com/best-crm-for-coaches-and-consultants) — Consolidate booking calendars, sales pipelines, courses, and SMS reminders into one $97/mo stack.
 
 ### Head-to-Head Comparisons & Switchers ([Comparisons Hub](https://crmbenchmarks.com/comparisons))
+- [GoHighLevel vs Skool & Circle (2026)](https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle) — Why coaches paying $99 to $499/mo for Skool/Circle + separate funnels & CRM compare against GoHighLevel ($97 flat).
+- [GoHighLevel vs Teachable (2026)](https://crmbenchmarks.com/gohighlevel-vs-teachable) — Comparing Teachable's Starter/Builder/Growth tiers and sales fees against GoHighLevel ($97/mo unlimited courses & funnels).
+- [GoHighLevel vs Copper CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-copper-crm) — Why 5-user teams paying $295 to $495/mo on Copper Pro/Business compare against GoHighLevel ($97/mo flat).
+- [GoHighLevel vs Nutshell CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-nutshell-crm) — Break-even seat math comparing Nutshell Pro/Business ($210 to $295/mo for 5 users) against GoHighLevel ($97 flat).
+- [GoHighLevel vs Freshsales (2026)](https://crmbenchmarks.com/gohighlevel-vs-freshsales) — Comparing Freshsales' per-user Growth/Pro/Enterprise tiers and Freddy AI add-ons against GoHighLevel ($97 flat).
+- [GoHighLevel vs Bitrix24 (2026)](https://crmbenchmarks.com/gohighlevel-vs-bitrix24) — Comparing two flat-rate CRMs: Bitrix24 (intranet, HR & tasks) vs GoHighLevel (ad funnels, SMS & agency white-label).
+- [GoHighLevel vs Zenoti (2026)](https://crmbenchmarks.com/gohighlevel-vs-zenoti) — Why Zenoti (~$300 to $500+/location + $2k-$5k setup) suits large chains while smaller med spas save with GoHighLevel.
+- [GoHighLevel vs Clio Grow (2026)](https://crmbenchmarks.com/gohighlevel-vs-clio-grow) — Why personal injury, family, and immigration law firms pair Clio Manage with GoHighLevel ($97 flat) instead of per-seat Clio Elite.
+- [GoHighLevel vs PandaDoc (2026)](https://crmbenchmarks.com/gohighlevel-vs-pandadoc) — Why 5-rep teams paying $245 to $325/mo for PandaDoc Business + a separate CRM compare against GoHighLevel ($97 flat).
+- [GoHighLevel vs Insightly (2026)](https://crmbenchmarks.com/gohighlevel-vs-insightly) — Why 5-user Insightly Pro/Enterprise teams ($245 to $495/mo annual) compare against GoHighLevel ($97/mo flat).
 - [GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta) — Direct agency margin comparison: flat-rate GoHighLevel SaaS Mode vs Vendasta wholesale fulfillment.
 - [GoHighLevel vs Kartra](https://crmbenchmarks.com/gohighlevel-vs-kartra) — Why Kartra's 5% Essentials transaction fee and contact tiers push growing businesses to HighLevel.
 - [GoHighLevel vs Kajabi](https://crmbenchmarks.com/gohighlevel-vs-kajabi) — Side-by-side price and feature math comparing HighLevel's unlimited courses & CRM against Kajabi's product caps.
