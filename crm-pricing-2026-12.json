@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 109,
+  "platformCount": 120,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -711,14 +711,14 @@
       "platform": "Markate",
       "verified_date": "2026-12-15",
       "currency": "USD",
-      "entry_tier_monthly_usd": "50",
-      "mid_tier_monthly_usd": "75",
-      "upper_tier_monthly_usd": "150",
+      "entry_tier_monthly_usd": "40",
+      "mid_tier_monthly_usd": "50",
+      "upper_tier_monthly_usd": "100",
       "pricing_model": "base_plus_5_employee",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "basic_sms",
-      "guide_url": "https://crmbenchmarks.com/jobber-and-servicetitan-alternatives"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-markate"
     },
     {
       "platform": "InsuredMine",
@@ -809,7 +809,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "chat_and_voice_ai",
-      "guide_url": "https://crmbenchmarks.com/best-ai-crm-software-for-small-business"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-intercom"
     },
     {
       "platform": "Vagaro",
@@ -1421,6 +1421,149 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon_sms",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip"
+    },
+    {
+      "platform": "Buildertrend",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "399",
+      "mid_tier_monthly_usd": "799",
+      "upper_tier_monthly_usd": "1099",
+      "pricing_model": "quote_annual_volume_unlimited_users",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_marketing_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-buildertrend"
+    },
+    {
+      "platform": "Kickserv",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "60",
+      "mid_tier_monthly_usd": "119",
+      "upper_tier_monthly_usd": "199",
+      "pricing_model": "user_tier_bundles",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_job_alerts",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-kickserv"
+    },
+    {
+      "platform": "ServiceMonster",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "129",
+      "mid_tier_monthly_usd": "149",
+      "upper_tier_monthly_usd": "250",
+      "pricing_model": "base_plus_15_per_user",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-servicemonster"
+    },
+    {
+      "platform": "Skimmer",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "49",
+      "mid_tier_monthly_usd": "98",
+      "upper_tier_monthly_usd": "300",
+      "pricing_model": "per_serviced_pool_location",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "service_alerts",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-pool-service-companies"
+    },
+    {
+      "platform": "Perspective Funnels",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "59",
+      "mid_tier_monthly_usd": "147",
+      "upper_tier_monthly_usd": "297",
+      "pricing_model": "funnel_and_lead_cap_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-perspective-funnels"
+    },
+    {
+      "platform": "Instapage",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "99",
+      "mid_tier_monthly_usd": "199",
+      "upper_tier_monthly_usd": "299",
+      "pricing_model": "traffic_cap_landing_pages",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-instapage"
+    },
+    {
+      "platform": "Respond.io",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "79",
+      "mid_tier_monthly_usd": "159",
+      "upper_tier_monthly_usd": "279",
+      "pricing_model": "base_plus_mac_and_seats",
+      "seat_minimum": "5",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "yes_whatsapp_and_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-respond-io"
+    },
+    {
+      "platform": "SharpSpring (Constant Contact)",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "449",
+      "mid_tier_monthly_usd": "899",
+      "upper_tier_monthly_usd": "1449",
+      "pricing_model": "contact_tier_agency_automation",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-sharpspring-constant-contact"
+    },
+    {
+      "platform": "Houzz Pro",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "99",
+      "mid_tier_monthly_usd": "199",
+      "upper_tier_monthly_usd": "399",
+      "pricing_model": "per_user_plus_ad_packages",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_client_messaging",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-remodelers-and-home-builders"
+    },
+    {
+      "platform": "JobTread",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "159",
+      "mid_tier_monthly_usd": "199",
+      "upper_tier_monthly_usd": "399",
+      "pricing_model": "base_plus_16_to_20_user",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_marketing_sms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-remodelers-and-home-builders"
+    },
+    {
+      "platform": "Zendesk Sell",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "19",
+      "mid_tier_monthly_usd": "55",
+      "upper_tier_monthly_usd": "115",
+      "pricing_model": "per_agent_sunset_transition",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell"
     }
   ]
 }
