@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 65,
+  "platformCount": 70,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -849,6 +849,71 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "yes_smart_campaigns",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-boldtrail-kvcore"
+    },
+    {
+      "platform": "Weave",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "199",
+      "mid_tier_monthly_usd": "348",
+      "upper_tier_monthly_usd": "497",
+      "pricing_model": "base_plus_modular_bundles",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "yes_clinic_voip",
+      "guide_url": "https://crmbenchmarks.com/weave-pricing-and-alternatives"
+    },
+    {
+      "platform": "Mailchimp",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "110",
+      "mid_tier_monthly_usd": "135",
+      "upper_tier_monthly_usd": "350",
+      "pricing_model": "contact_tiers_10k_example",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_credits",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-mailchimp"
+    },
+    {
+      "platform": "Klaviyo",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "150",
+      "mid_tier_monthly_usd": "195",
+      "upper_tier_monthly_usd": "450",
+      "pricing_model": "active_profile_tiers_10k_example",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "credit_bundles",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-klaviyo"
+    },
+    {
+      "platform": "Calendly",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "0",
+      "mid_tier_monthly_usd": "10",
+      "upper_tier_monthly_usd": "16",
+      "pricing_model": "per_seat_annual",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_reminders_only",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity"
+    },
+    {
+      "platform": "Acuity Scheduling",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "16",
+      "mid_tier_monthly_usd": "27",
+      "upper_tier_monthly_usd": "49",
+      "pricing_model": "calendar_count_tiers_annual",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "one_way_reminders",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity"
     }
   ]
 }
