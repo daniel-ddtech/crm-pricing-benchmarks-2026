@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 96,
+  "platformCount": 109,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -397,7 +397,7 @@
     },
     {
       "platform": "OpenPhone (Quo)",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-15",
       "currency": "USD",
       "entry_tier_monthly_usd": "15",
       "mid_tier_monthly_usd": "23",
@@ -406,7 +406,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "yes_phone_app",
-      "guide_url": "https://crmbenchmarks.com/best-missed-call-text-back-software"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-openphone-quo"
     },
     {
       "platform": "LMN",
@@ -440,12 +440,12 @@
       "currency": "USD",
       "entry_tier_monthly_usd": "49",
       "mid_tier_monthly_usd": "99",
-      "upper_tier_monthly_usd": "299",
+      "upper_tier_monthly_usd": "149",
       "pricing_model": "per_route_unlimited_office",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "pro_tier",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-pest-control"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-gorilladesk"
     },
     {
       "platform": "FieldRoutes",
@@ -1252,6 +1252,175 @@
       "mandatory_onboarding_usd": "1000",
       "native_2way_sms": "managed_agency_inbox",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing"
+    },
+    {
+      "platform": "Pabau",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "59",
+      "mid_tier_monthly_usd": "104",
+      "upper_tier_monthly_usd": "250",
+      "pricing_model": "quote_team_clinic_suite",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "metered_credits",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-pabau"
+    },
+    {
+      "platform": "SimplePractice",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "49",
+      "mid_tier_monthly_usd": "79",
+      "upper_tier_monthly_usd": "99",
+      "pricing_model": "per_clinician_ehr",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "appointment_reminders",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-simplepractice"
+    },
+    {
+      "platform": "Practice Better",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "35",
+      "mid_tier_monthly_usd": "69",
+      "upper_tier_monthly_usd": "155",
+      "pricing_model": "client_volume_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-practice-better"
+    },
+    {
+      "platform": "GetResponse",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "19",
+      "mid_tier_monthly_usd": "59",
+      "upper_tier_monthly_usd": "69",
+      "pricing_model": "contact_tier_email_funnels",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-getresponse"
+    },
+    {
+      "platform": "MailerLite",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "12",
+      "mid_tier_monthly_usd": "25",
+      "upper_tier_monthly_usd": "69",
+      "pricing_model": "subscriber_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-mailerlite"
+    },
+    {
+      "platform": "Unbounce",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "74",
+      "mid_tier_monthly_usd": "149",
+      "upper_tier_monthly_usd": "249",
+      "pricing_model": "traffic_tier_landing_pages",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages"
+    },
+    {
+      "platform": "Leadpages",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "37",
+      "mid_tier_monthly_usd": "74",
+      "upper_tier_monthly_usd": "199",
+      "pricing_model": "page_and_testing_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages"
+    },
+    {
+      "platform": "Sierra Interactive",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "500",
+      "mid_tier_monthly_usd": "700",
+      "upper_tier_monthly_usd": "900",
+      "pricing_model": "team_package_plus_ai_addon",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "yes_included_allotment",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-sierra-interactive"
+    },
+    {
+      "platform": "Attio",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "0",
+      "mid_tier_monthly_usd": "36",
+      "upper_tier_monthly_usd": "80",
+      "pricing_model": "per_seat_modern_crm",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-attio"
+    },
+    {
+      "platform": "Zapier",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "30",
+      "mid_tier_monthly_usd": "104",
+      "upper_tier_monthly_usd": "299",
+      "pricing_model": "task_volume_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost"
+    },
+    {
+      "platform": "Make.com",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "11",
+      "mid_tier_monthly_usd": "19",
+      "upper_tier_monthly_usd": "35",
+      "pricing_model": "operations_volume_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost"
+    },
+    {
+      "platform": "AWeber",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "15",
+      "mid_tier_monthly_usd": "30",
+      "upper_tier_monthly_usd": "150",
+      "pricing_model": "subscriber_tier_email",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip"
+    },
+    {
+      "platform": "Drip",
+      "verified_date": "2026-12-15",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "39",
+      "mid_tier_monthly_usd": "89",
+      "upper_tier_monthly_usd": "154",
+      "pricing_model": "subscriber_tier_ecommerce",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip"
     }
   ]
 }

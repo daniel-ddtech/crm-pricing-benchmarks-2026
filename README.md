@@ -1,20 +1,20 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 15, 2026** (USD) — covering **96 CRM & field-service platforms** and **127 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 15, 2026** (USD) — covering **109 CRM & field-service platforms** and **143 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- **[96-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 127-Guide Catalog](https://crmbenchmarks.com/catalog)
+- **[109-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
+- [Complete 143-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
 ## Machine-Readable Data Files
 
-- `crm-pricing-2026-12.csv` — CSV of 96 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
-- `crm-pricing-2026-12.json` — Structured JSON export of the same 96-platform dataset.
+- `crm-pricing-2026-12.csv` — CSV of 109 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
+- `crm-pricing-2026-12.json` — Structured JSON export of the same 109-platform dataset.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## All 96 Verified CRM Platforms (December 2026, USD)
+## All 109 Verified CRM Platforms (December 2026, USD)
 
 | Platform | Entry Tier | Mid Tier | Upper Tier | Pricing Model & Setup Fees | Deep-Dive Benchmark |
 |---|---:|---:|---:|---|---|
@@ -48,10 +48,10 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Shape CRM** | $119/mo | $119/mo | $119/mo | `per_user` (min 1 seat, $0 setup) | [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) |
 | **RepCard** | $0/mo | $20/mo | $49/mo | `per_user` (min 1 seat, $0 setup) | [Best Solar CRM Software](https://crmbenchmarks.com/best-crm-for-solar-companies) |
 | **SalesRabbit** | $39/mo | $53/mo | $75/mo | `per_user_5_min` (min 5 seats, $0 setup) | [Best Solar CRM Software](https://crmbenchmarks.com/best-crm-for-solar-companies) |
-| **OpenPhone (Quo)** | $15/mo | $23/mo | $35/mo | `per_user_plus_5_num` (min 1 seat, $0 setup) | [Best Missed-Call Text-Back Software](https://crmbenchmarks.com/best-missed-call-text-back-software) |
+| **OpenPhone (Quo)** | $15/mo | $23/mo | $35/mo | `per_user_plus_5_num` (min 1 seat, $0 setup) | [GoHighLevel vs OpenPhone (Quo) (2026)](https://crmbenchmarks.com/gohighlevel-vs-openphone-quo) |
 | **LMN** | $297/mo | $598/mo | $648/mo | `bundled_crew_licenses` (min 1 seat, $797 setup) | [Best Landscaping & Lawn Care CRM (2026)](https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care) |
 | **Yardbook** | $0/mo | $35/mo | $50/mo | `flat_business_tiers` (min 1 seat, $0 setup) | [Best Landscaping & Lawn Care CRM (2026)](https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care) |
-| **GorillaDesk** | $49/mo | $99/mo | $299/mo | `per_route_unlimited_office` (min 1 seat, $0 setup) | [Best Pest Control CRM (2026)](https://crmbenchmarks.com/best-crm-for-pest-control) |
+| **GorillaDesk** | $49/mo | $99/mo | $149/mo | `per_route_unlimited_office` (min 1 seat, $0 setup) | [GoHighLevel vs GorillaDesk (2026)](https://crmbenchmarks.com/gohighlevel-vs-gorilladesk) |
 | **FieldRoutes** | $350/mo | $650/mo | $1200/mo | `active_customer_volume` (min 1 seat, $1000 setup) | [Best Pest Control CRM (2026)](https://crmbenchmarks.com/best-crm-for-pest-control) |
 | **FieldPulse** | $89/mo | $179/mo | $299/mo | `quote_base_plus_per_user` (min 1 seat, $250 setup) | [GoHighLevel vs FieldPulse (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldpulse) |
 | **SmartMoving** | $299/mo | $399/mo | $699/mo | `base_plus_seats_crew` (min 1 seat, $0 setup) | [Best Moving Company CRM (2026)](https://crmbenchmarks.com/best-crm-for-moving-companies) |
@@ -114,15 +114,32 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Less Annoying CRM** | $15/mo | $15/mo | $15/mo | `flat_per_user_single_tier` (min 1 seat, $0 setup) | [GoHighLevel vs Less Annoying CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-less-annoying-crm) |
 | **Fergus** | $53/mo | $77/mo | $150/mo | `per_user_trade_nz_au_uk` (min 1 seat, $0 setup) | [Best CRM for NZ Tradies (2026)](https://crmbenchmarks.com/best-crm-for-tradies-new-zealand) |
 | **Scorpion Marketing** | $500/mo | $1500/mo | $2500/mo | `quote_12mo_agency_retainer` (min 1 seat, $1000 setup) | [GoHighLevel vs Scorpion Marketing (2026)](https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing) |
+| **Pabau** | $59/mo | $104/mo | $250/mo | `quote_team_clinic_suite` (min 1 seat, $0 setup) | [GoHighLevel vs Pabau (2026)](https://crmbenchmarks.com/gohighlevel-vs-pabau) |
+| **SimplePractice** | $49/mo | $79/mo | $99/mo | `per_clinician_ehr` (min 1 seat, $0 setup) | [GoHighLevel vs SimplePractice (2026)](https://crmbenchmarks.com/gohighlevel-vs-simplepractice) |
+| **Practice Better** | $35/mo | $69/mo | $155/mo | `client_volume_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Practice Better (2026)](https://crmbenchmarks.com/gohighlevel-vs-practice-better) |
+| **GetResponse** | $19/mo | $59/mo | $69/mo | `contact_tier_email_funnels` (min 1 seat, $0 setup) | [GoHighLevel vs GetResponse (2026)](https://crmbenchmarks.com/gohighlevel-vs-getresponse) |
+| **MailerLite** | $12/mo | $25/mo | $69/mo | `subscriber_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs MailerLite (2026)](https://crmbenchmarks.com/gohighlevel-vs-mailerlite) |
+| **Unbounce** | $74/mo | $149/mo | $249/mo | `traffic_tier_landing_pages` (min 1 seat, $0 setup) | [GoHighLevel vs Unbounce & Leadpages](https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages) |
+| **Leadpages** | $37/mo | $74/mo | $199/mo | `page_and_testing_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Unbounce & Leadpages](https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages) |
+| **Sierra Interactive** | $500/mo | $700/mo | $900/mo | `team_package_plus_ai_addon` (min 1 seat, $500 setup) | [GoHighLevel vs Sierra Interactive](https://crmbenchmarks.com/gohighlevel-vs-sierra-interactive) |
+| **Attio** | $0/mo | $36/mo | $80/mo | `per_seat_modern_crm` (min 1 seat, $0 setup) | [GoHighLevel vs Attio (2026)](https://crmbenchmarks.com/gohighlevel-vs-attio) |
+| **Zapier** | $30/mo | $104/mo | $299/mo | `task_volume_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Zapier & Make (2026)](https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost) |
+| **Make.com** | $11/mo | $19/mo | $35/mo | `operations_volume_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Zapier & Make (2026)](https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost) |
+| **AWeber** | $15/mo | $30/mo | $150/mo | `subscriber_tier_email` (min 1 seat, $0 setup) | [GoHighLevel vs AWeber & Drip (2026)](https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip) |
+| **Drip** | $39/mo | $89/mo | $154/mo | `subscriber_tier_ecommerce` (min 1 seat, $0 setup) | [GoHighLevel vs AWeber & Drip (2026)](https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip) |
 
 ---
 
-## Complete Directory of 127 Verified Guides
+## Complete Directory of 143 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
 - [GoHighLevel Pricing in Europe (2026)](https://crmbenchmarks.com/gohighlevel-pricing-europe-germany-france-spain) — European agencies & SMBs in Germany, France, Spain, and Portugal checking EUR pricing, VAT, GDPR compliance, and WhatsApp costs.
 - [GoHighLevel Annual vs Monthly (2026)](https://crmbenchmarks.com/gohighlevel-annual-vs-monthly-pricing) — Exact 2-months-free savings ($194 to $994/yr) on GoHighLevel annual billing—and why you should test monthly first.
 - [GoHighLevel LC Email & WordPress Pricing](https://crmbenchmarks.com/gohighlevel-lc-email-and-wordpress-addon-pricing) — Real December 2026 cost math for GoHighLevel LC Email, WordPress Hosting ($10–$497/mo), and Listings add-ons.
+- [GoHighLevel Voice AI Pricing (2026)](https://crmbenchmarks.com/gohighlevel-voice-ai-pricing-and-cost-per-minute) — Exact per-minute GoHighLevel Voice AI math (~$0.07 to $0.23/min) and the break-even call volume for $97/mo Unlimited AI.
+- [GoHighLevel Conversation AI Pricing](https://crmbenchmarks.com/gohighlevel-conversation-ai-pricing-vs-unlimited) — Break-even message counts for GoHighLevel Conversation AI across SMS, Instagram DM, WhatsApp, and webchat.
+- [GoHighLevel vs Zapier & Make (2026)](https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost) — How agencies cut $100 to $300/mo Zapier bills using GoHighLevel's unlimited native workflows and $0.01 webhook/Sheets actions.
+- [CRM Cost for 5, 10 & 25 Users (2026)](https://crmbenchmarks.com/gohighlevel-pricing-for-5-10-and-25-users) — Exact 5-user, 10-user, and 25-user monthly cost matrix across GoHighLevel, HubSpot, monday, Pipedrive, and Salesforce.
 - [GHL A2P 10DLC & SMS Fees](https://crmbenchmarks.com/gohighlevel-a2p-10dlc-and-sms-pricing-guide) — Exact per-segment SMS math, A2P 10DLC carrier registration costs, and monthly spend scenarios.
 - [GHL Pricing: UK, Canada & Australia](https://crmbenchmarks.com/gohighlevel-pricing-uk-canada-australia) — Real GBP, CAD, and AUD total cost breakdown including non-US SMS rates and local number setup.
 - [monday CRM Real Pricing (2026)](https://crmbenchmarks.com/monday-crm-pricing-real-cost) — Exact 3-seat minimum and seat-bracket math (3, 5, 10 users) plus when flat-rate HighLevel beats monday CRM.
@@ -165,6 +182,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [Jobber & ServiceTitan Alternatives](https://crmbenchmarks.com/jobber-and-servicetitan-alternatives) — 12-month cost math for service businesses switching off per-tech pricing or heavy enterprise contracts.
 
 ### Agencies & Vertical CRMs ([Agencies & Verticals Hub](https://crmbenchmarks.com/agencies))
+- [Best UK Agency CRM (2026)](https://crmbenchmarks.com/best-crm-for-marketing-agencies-uk) — UK marketing agencies comparing GoHighLevel (~£235–£395/mo flat GBP) for white-label SaaS rebilling vs HubSpot and Vendasta.
 - [Best Med Spa & Dental CRM](https://crmbenchmarks.com/best-crm-for-med-spas-and-dental-clinics) — Real monthly cost for aesthetic clinics and dental practices comparing HighLevel vs Boulevard.
 - [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) — Why independent brokerages use flat-rate $97/mo automation for 12-month buyer nurture and realtor updates.
 - [Best Gym & Fitness Studio CRM](https://crmbenchmarks.com/best-crm-for-gyms-and-fitness-studios) — How boutique gyms convert 6-week challenge and trial leads without paying Mindbody add-on tiers.
@@ -207,6 +225,17 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [GoHighLevel vs Kit & Flodesk (2026)](https://crmbenchmarks.com/gohighlevel-vs-kit-and-flodesk) — Comparing Kit's subscriber-tiered pricing and Flodesk's $46-$99/mo plans against GoHighLevel ($97/mo full CRM & funnels).
 - [GoHighLevel vs Less Annoying CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-less-annoying-crm) — Small teams comparing Less Annoying CRM ($15/user/mo, zero SMS/funnels) against GoHighLevel ($97/mo flat for unlimited seats).
 - [GoHighLevel vs Scorpion Marketing (2026)](https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing) — Contractors and law firms leaving $500 to $2,500+/mo Scorpion retainers to own their website, phone tracking, and CRM in GoHighLevel.
+- [GoHighLevel vs GorillaDesk (2026)](https://crmbenchmarks.com/gohighlevel-vs-gorilladesk) — Pest control, pool, and lawn operators comparing GorillaDesk ($49–$149+ per route) vs GoHighLevel ($97/mo flat).
+- [GoHighLevel vs Pabau (2026)](https://crmbenchmarks.com/gohighlevel-vs-pabau) — Aesthetic clinics and med spas comparing Pabau's solo/custom team quotes against GoHighLevel for patient acquisition.
+- [GoHighLevel vs SimplePractice (2026)](https://crmbenchmarks.com/gohighlevel-vs-simplepractice) — Group therapy and wellness practices comparing SimplePractice's $49–$99/clinician bills vs GoHighLevel for intake & marketing.
+- [GoHighLevel vs Practice Better (2026)](https://crmbenchmarks.com/gohighlevel-vs-practice-better) — Nutritionists and health coaches comparing Practice Better ($69–$155/mo + add-ons) vs GoHighLevel ($97/mo flat).
+- [GoHighLevel vs GetResponse (2026)](https://crmbenchmarks.com/gohighlevel-vs-getresponse) — Comparing GetResponse's contact-tiered email & webinar pricing against GoHighLevel ($97/mo unlimited contacts, CRM & SMS).
+- [GoHighLevel vs MailerLite (2026)](https://crmbenchmarks.com/gohighlevel-vs-mailerlite) — Comparing MailerLite's tightened 250-subscriber free cap and scaling tiers against GoHighLevel ($97/mo flat CRM & funnels).
+- [GoHighLevel vs Unbounce & Leadpages](https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages) — Why advertisers paying $99 to $249/mo for Unbounce or Leadpages + Zapier + CRM switch to GoHighLevel ($97/mo unlimited).
+- [GoHighLevel vs Sierra Interactive](https://crmbenchmarks.com/gohighlevel-vs-sierra-interactive) — Real estate teams comparing Sierra Interactive ($500–$900/mo with AI add-on) against GoHighLevel ($97/mo flat).
+- [GoHighLevel vs Attio (2026)](https://crmbenchmarks.com/gohighlevel-vs-attio) — B2B teams and agencies comparing Attio's $30 to $85/user/mo flexible CRM against GoHighLevel's $97/mo flat all-in-one stack.
+- [GoHighLevel vs OpenPhone (Quo) (2026)](https://crmbenchmarks.com/gohighlevel-vs-openphone-quo) — Local teams comparing OpenPhone/Quo ($15–$35/user/mo phone app) against GoHighLevel ($97/mo flat phone, missed-call SMS & CRM).
+- [GoHighLevel vs AWeber & Drip (2026)](https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip) — Comparing legacy AWeber and e-commerce Drip list-size bills against GoHighLevel ($97/mo unlimited contacts + CRM).
 - [GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta) — Direct agency margin comparison: flat-rate GoHighLevel SaaS Mode vs Vendasta wholesale fulfillment.
 - [GoHighLevel vs Kartra](https://crmbenchmarks.com/gohighlevel-vs-kartra) — Why Kartra's 5% Essentials transaction fee and contact tiers push growing businesses to HighLevel.
 - [GoHighLevel vs Kajabi](https://crmbenchmarks.com/gohighlevel-vs-kajabi) — Side-by-side price and feature math comparing HighLevel's unlimited courses & CRM against Kajabi's product caps.

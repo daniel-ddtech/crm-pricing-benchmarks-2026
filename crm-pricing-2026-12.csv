@@ -29,10 +29,10 @@ Better Agency,2026-12-13,USD,59,89,236,per_seat_plus_49,1,0,yes_pc_insurance,htt
 Shape CRM,2026-12-13,USD,119,119,119,per_user,1,0,yes_builtin,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
 RepCard,2026-12-13,USD,0,20,49,per_user,1,0,limited,https://crmbenchmarks.com/best-crm-for-solar-companies
 SalesRabbit,2026-12-13,USD,39,53,75,per_user_5_min,5,0,addon,https://crmbenchmarks.com/best-crm-for-solar-companies
-OpenPhone (Quo),2026-12-13,USD,15,23,35,per_user_plus_5_num,1,0,yes_phone_app,https://crmbenchmarks.com/best-missed-call-text-back-software
+OpenPhone (Quo),2026-12-15,USD,15,23,35,per_user_plus_5_num,1,0,yes_phone_app,https://crmbenchmarks.com/gohighlevel-vs-openphone-quo
 LMN,2026-12-15,USD,297,598,648,bundled_crew_licenses,1,797,no,https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care
 Yardbook,2026-12-15,USD,0,35,50,flat_business_tiers,1,0,business_tier,https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care
-GorillaDesk,2026-12-15,USD,49,99,299,per_route_unlimited_office,1,0,pro_tier,https://crmbenchmarks.com/best-crm-for-pest-control
+GorillaDesk,2026-12-15,USD,49,99,149,per_route_unlimited_office,1,0,pro_tier,https://crmbenchmarks.com/gohighlevel-vs-gorilladesk
 FieldRoutes,2026-12-15,USD,350,650,1200,active_customer_volume,1,1000,addon,https://crmbenchmarks.com/best-crm-for-pest-control
 FieldPulse,2026-12-15,USD,89,179,299,quote_base_plus_per_user,1,250,addon,https://crmbenchmarks.com/gohighlevel-vs-fieldpulse
 SmartMoving,2026-12-15,USD,299,399,699,base_plus_seats_crew,1,0,builtin_higher_tier,https://crmbenchmarks.com/best-crm-for-moving-companies
@@ -95,3 +95,16 @@ Flodesk,2026-12-15,USD,46,99,99,flat_email_and_checkout,1,0,no,https://crmbenchm
 Less Annoying CRM,2026-12-15,USD,15,15,15,flat_per_user_single_tier,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-less-annoying-crm
 Fergus,2026-12-15,USD,53,77,150,per_user_trade_nz_au_uk,1,0,basic_job_texts,https://crmbenchmarks.com/best-crm-for-tradies-new-zealand
 Scorpion Marketing,2026-12-15,USD,500,1500,2500,quote_12mo_agency_retainer,1,1000,managed_agency_inbox,https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing
+Pabau,2026-12-15,USD,59,104,250,quote_team_clinic_suite,1,0,metered_credits,https://crmbenchmarks.com/gohighlevel-vs-pabau
+SimplePractice,2026-12-15,USD,49,79,99,per_clinician_ehr,1,0,appointment_reminders,https://crmbenchmarks.com/gohighlevel-vs-simplepractice
+Practice Better,2026-12-15,USD,35,69,155,client_volume_tiers,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-practice-better
+GetResponse,2026-12-15,USD,19,59,69,contact_tier_email_funnels,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-getresponse
+MailerLite,2026-12-15,USD,12,25,69,subscriber_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-mailerlite
+Unbounce,2026-12-15,USD,74,149,249,traffic_tier_landing_pages,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages
+Leadpages,2026-12-15,USD,37,74,199,page_and_testing_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-unbounce-and-leadpages
+Sierra Interactive,2026-12-15,USD,500,700,900,team_package_plus_ai_addon,1,500,yes_included_allotment,https://crmbenchmarks.com/gohighlevel-vs-sierra-interactive
+Attio,2026-12-15,USD,0,36,80,per_seat_modern_crm,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-attio
+Zapier,2026-12-15,USD,30,104,299,task_volume_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost
+Make.com,2026-12-15,USD,11,19,35,operations_volume_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-zapier-and-make-automation-cost
+AWeber,2026-12-15,USD,15,30,150,subscriber_tier_email,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip
+Drip,2026-12-15,USD,39,89,154,subscriber_tier_ecommerce,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip
