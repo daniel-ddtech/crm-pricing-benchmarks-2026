@@ -1,20 +1,20 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **175 CRM & field-service platforms** and **220 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **191 CRM & field-service platforms** and **230 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- **[175-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 220-Guide Catalog](https://crmbenchmarks.com/catalog)
+- **[191-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
+- [Complete 230-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
 ## Machine-Readable Data Files
 
-- `crm-pricing-2026-12.csv` — CSV of 175 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
-- `crm-pricing-2026-12.json` — Structured JSON export of the same 175-platform dataset.
+- `crm-pricing-2026-12.csv` — CSV of 191 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
+- `crm-pricing-2026-12.json` — Structured JSON export of the same 191-platform dataset.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## All 175 Verified CRM Platforms (December 2026, USD)
+## All 191 Verified CRM Platforms (December 2026, USD)
 
 | Platform | Entry Tier | Mid Tier | Upper Tier | Pricing Model & Setup Fees | Deep-Dive Benchmark |
 |---|---:|---:|---:|---|---|
@@ -193,10 +193,26 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **FieldRoutes** | $350/mo | $550/mo | $900/mo | `active_customer_quote` (min 1 seat, $500 setup) | [GoHighLevel vs FieldRoutes (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldroutes) |
 | **SingleOps** | $200/mo | $350/mo | $500/mo | `tier_plus_office_seats` (min 1 seat, $500 setup) | [GoHighLevel vs SingleOps & Aspire](https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire) |
 | **Aspire Software** | $920/mo | $1300/mo | $3000/mo | `revenue_quote_unlimited_users` (min 1 seat, $1500 setup) | [GoHighLevel vs SingleOps & Aspire](https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire) |
+| **Synthflow** | $2500/mo | $2500/mo | $4500/mo | `enterprise_annual_voice_ai` (min 1 seat, $0 setup) | [GoHighLevel vs Synthflow & Retell AI](https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai) |
+| **Retell AI** | $70/mo | $210/mo | $450/mo | `payg_per_minute_dev_api` (min 1 seat, $0 setup) | [GoHighLevel vs Synthflow & Retell AI](https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai) |
+| **Smith.ai** | $150/mo | $300/mo | $900/mo | `per_call_bundle_ai_or_live` (min 1 seat, $0 setup) | [GoHighLevel vs Smith.ai & Ruby](https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby) |
+| **Ruby Receptionists** | $250/mo | $720/mo | $1725/mo | `per_minute_live_receptionist` (min 1 seat, $0 setup) | [GoHighLevel vs Smith.ai & Ruby](https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby) |
+| **Kommo (amoCRM)** | $25/mo | $35/mo | $45/mo | `per_user_6mo_min` (min 1 seat, $0 setup) | [GoHighLevel vs Kommo (amoCRM)](https://crmbenchmarks.com/gohighlevel-vs-kommo) |
+| **Odoo CRM** | $0/mo | $31/mo | $61/mo | `per_user_multi_app_erp` (min 1 seat, $0 setup) | [GoHighLevel vs Odoo CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-odoo-crm) |
+| **Crisp** | $45/mo | $95/mo | $295/mo | `flat_workspace_seat_caps` (min 1 seat, $0 setup) | [GoHighLevel vs Crisp & Tidio](https://crmbenchmarks.com/gohighlevel-vs-crisp-and-tidio) |
+| **Tidio** | $29/mo | $120/mo | $300/mo | `conversation_metered_chat` (min 1 seat, $0 setup) | [GoHighLevel vs Crisp & Tidio](https://crmbenchmarks.com/gohighlevel-vs-crisp-and-tidio) |
+| **AgencyAnalytics** | $100/mo | $300/mo | $600/mo | `per_client_20_to_25_reporting` (min 1 seat, $0 setup) | [GoHighLevel vs AgencyAnalytics](https://crmbenchmarks.com/gohighlevel-vs-agencyanalytics) |
+| **CallTrackingMetrics** | $65/mo | $149/mo | $274/mo | `base_plus_usage_tracking` (min 1 seat, $0 setup) | [GoHighLevel vs CallTrackingMetrics](https://crmbenchmarks.com/gohighlevel-vs-calltrackingmetrics) |
+| **17hats** | $15/mo | $25/mo | $45/mo | `solo_flat_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs 17hats & Bonsai](https://crmbenchmarks.com/gohighlevel-vs-17hats-and-bonsai) |
+| **Bonsai** | $19/mo | $29/mo | $49/mo | `per_user_annual_freelance` (min 1 seat, $0 setup) | [GoHighLevel vs 17hats & Bonsai](https://crmbenchmarks.com/gohighlevel-vs-17hats-and-bonsai) |
+| **Grasshopper** | $14/mo | $25/mo | $55/mo | `flat_account_phone_lines` (min 1 seat, $20 setup) | [GoHighLevel vs Grasshopper & Quo](https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone) |
+| **Quo (OpenPhone)** | $15/mo | $23/mo | $35/mo | `per_user_annual_voip` (min 1 seat, $0 setup) | [GoHighLevel vs Grasshopper & Quo](https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone) |
+| **Cal.com** | $0/mo | $12/mo | $28/mo | `per_user_scheduling` (min 1 seat, $0 setup) | [GoHighLevel vs Cal.com & SavvyCal](https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal) |
+| **SavvyCal** | $10/mo | $17/mo | $20/mo | `per_user_scheduling` (min 1 seat, $0 setup) | [GoHighLevel vs Cal.com & SavvyCal](https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal) |
 
 ---
 
-## Complete Directory of 220 Verified Guides
+## Complete Directory of 230 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
 - [GoHighLevel Pricing in Europe (2026)](https://crmbenchmarks.com/gohighlevel-pricing-europe-germany-france-spain) — European agencies & SMBs in Germany, France, Spain, and Portugal checking EUR pricing, VAT, GDPR compliance, and WhatsApp costs.
@@ -379,6 +395,16 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [GoHighLevel vs FieldRoutes (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldroutes) — Pest control and lawn-care operators comparing FieldRoutes ($350+/mo annual quotes) vs GoHighLevel ($97/mo flat).
 - [GoHighLevel vs SingleOps & Aspire](https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire) — Tree care and commercial landscaping firms comparing SingleOps ($200–$550+) and Aspire (~$1,300/mo) vs GoHighLevel.
 - [GoHighLevel vs BuildOps & ServiceTrade](https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade) — Commercial HVAC, mechanical, electrical, and fire-protection contractors comparing BuildOps & ServiceTrade vs GoHighLevel.
+- [GoHighLevel vs Synthflow & Retell AI](https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai) — Agencies and SMBs comparing GoHighLevel's built-in Voice AI against Synthflow enterprise contracts and Retell AI APIs.
+- [GoHighLevel vs Smith.ai & Ruby](https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby) — Law firms, clinics, and contractors replacing $300–$1,725/mo virtual receptionists with GoHighLevel Voice AI & SMS.
+- [GoHighLevel vs Kommo (amoCRM)](https://crmbenchmarks.com/gohighlevel-vs-kommo) — WhatsApp-first sales teams in Spain, Portugal, UK, and US comparing Kommo per-seat pricing vs GoHighLevel ($97/mo).
+- [GoHighLevel vs Odoo CRM (2026)](https://crmbenchmarks.com/gohighlevel-vs-odoo-crm) — US and European SMBs comparing Odoo's per-user ERP pricing (€24.90–$61/seat) vs GoHighLevel ($97/mo flat CRM).
+- [GoHighLevel vs Crisp & Tidio](https://crmbenchmarks.com/gohighlevel-vs-crisp-and-tidio) — Websites and agencies comparing Crisp and Tidio live-chat/AI tiers against GoHighLevel's SMS chat widget & CRM.
+- [GoHighLevel vs AgencyAnalytics](https://crmbenchmarks.com/gohighlevel-vs-agencyanalytics) — Marketing agencies comparing AgencyAnalytics' $20–$25/client reporting bills vs GoHighLevel Unlimited ($297/mo).
+- [GoHighLevel vs CallTrackingMetrics](https://crmbenchmarks.com/gohighlevel-vs-calltrackingmetrics) — Agencies and local businesses comparing CallTrackingMetrics base + usage rates vs GoHighLevel LC Phone.
+- [GoHighLevel vs 17hats & Bonsai](https://crmbenchmarks.com/gohighlevel-vs-17hats-and-bonsai) — Solopreneurs and boutique studios outgrowing 17hats and Bonsai comparing 3–5 user bills vs GoHighLevel ($97/mo).
+- [GoHighLevel vs Grasshopper & Quo](https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone) — Small businesses comparing Grasshopper and Quo (OpenPhone) phone apps against GoHighLevel ($97/mo CRM + phone).
+- [GoHighLevel vs Cal.com & SavvyCal](https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal) — Sales teams comparing Cal.com Teams and SavvyCal per-user booking fees vs GoHighLevel's unlimited-seat calendars.
 - [GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta) — Direct agency margin comparison: flat-rate GoHighLevel SaaS Mode vs Vendasta wholesale fulfillment.
 - [GoHighLevel vs Kartra](https://crmbenchmarks.com/gohighlevel-vs-kartra) — Why Kartra's 5% Essentials transaction fee and contact tiers push growing businesses to HighLevel.
 - [GoHighLevel vs Kajabi](https://crmbenchmarks.com/gohighlevel-vs-kajabi) — Side-by-side price and feature math comparing HighLevel's unlimited courses & CRM against Kajabi's product caps.

@@ -174,3 +174,19 @@ Houzz Pro,2026-12-16,USD,99,199,399,tier_plus_50_extra_seat,1,0,teams_front_desk
 FieldRoutes,2026-12-16,USD,350,550,900,active_customer_quote,1,500,marketing_pro_addon,https://crmbenchmarks.com/gohighlevel-vs-fieldroutes
 SingleOps,2026-12-16,USD,200,350,500,tier_plus_office_seats,1,500,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
 Aspire Software,2026-12-16,USD,920,1300,3000,revenue_quote_unlimited_users,1,1500,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
+Synthflow,2026-12-16,USD,2500,2500,4500,enterprise_annual_voice_ai,1,0,voice_ai_only,https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai
+Retell AI,2026-12-16,USD,70,210,450,payg_per_minute_dev_api,1,0,voice_api_only,https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai
+Smith.ai,2026-12-16,USD,150,300,900,per_call_bundle_ai_or_live,1,0,intake_sync_only,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
+Ruby Receptionists,2026-12-16,USD,250,720,1725,per_minute_live_receptionist,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
+Kommo (amoCRM),2026-12-16,USD,25,35,45,per_user_6mo_min,1,0,whatsapp_and_ig_native,https://crmbenchmarks.com/gohighlevel-vs-kommo
+Odoo CRM,2026-12-16,USD,0,31,61,per_user_multi_app_erp,1,0,paid_sms_credits,https://crmbenchmarks.com/gohighlevel-vs-odoo-crm
+Crisp,2026-12-16,USD,45,95,295,flat_workspace_seat_caps,1,0,web_chat_not_sms,https://crmbenchmarks.com/gohighlevel-vs-crisp-and-tidio
+Tidio,2026-12-16,USD,29,120,300,conversation_metered_chat,1,0,web_chat_not_sms,https://crmbenchmarks.com/gohighlevel-vs-crisp-and-tidio
+AgencyAnalytics,2026-12-16,USD,100,300,600,per_client_20_to_25_reporting,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-agencyanalytics
+CallTrackingMetrics,2026-12-16,USD,65,149,274,base_plus_usage_tracking,1,0,yes_usage_sms,https://crmbenchmarks.com/gohighlevel-vs-calltrackingmetrics
+17hats,2026-12-16,USD,15,25,45,solo_flat_tiers,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-17hats-and-bonsai
+Bonsai,2026-12-16,USD,19,29,49,per_user_annual_freelance,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-17hats-and-bonsai
+Grasshopper,2026-12-16,USD,14,25,55,flat_account_phone_lines,1,20,basic_sms_app,https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone
+Quo (OpenPhone),2026-12-16,USD,15,23,35,per_user_annual_voip,1,0,yes_shared_sms,https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone
+Cal.com,2026-12-16,USD,0,12,28,per_user_scheduling,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal
+SavvyCal,2026-12-16,USD,10,17,20,per_user_scheduling,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal
