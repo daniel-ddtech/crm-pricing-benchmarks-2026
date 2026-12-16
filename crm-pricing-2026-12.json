@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 157,
+  "platformCount": 164,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -2045,6 +2045,97 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "growth_redtail_speak",
       "guide_url": "https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners"
+    },
+    {
+      "platform": "Clientify",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "41",
+      "mid_tier_monthly_usd": "105",
+      "upper_tier_monthly_usd": "175",
+      "pricing_model": "tier_base_plus_seats_eu",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "whatsapp_meta_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-clientify"
+    },
+    {
+      "platform": "Sellsy",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "31",
+      "mid_tier_monthly_usd": "52",
+      "upper_tier_monthly_usd": "84",
+      "pricing_model": "per_user_annual_fr",
+      "seat_minimum": "2",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-sellsy"
+    },
+    {
+      "platform": "CentralStationCRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "27",
+      "mid_tier_monthly_usd": "84",
+      "upper_tier_monthly_usd": "164",
+      "pricing_model": "package_user_caps_de",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-centralstationcrm"
+    },
+    {
+      "platform": "Holded",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "36",
+      "mid_tier_monthly_usd": "73",
+      "upper_tier_monthly_usd": "122",
+      "pricing_model": "erp_package_tiers_es",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-holded"
+    },
+    {
+      "platform": "Alto (Zoopla)",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "113",
+      "mid_tier_monthly_usd": "113",
+      "upper_tier_monthly_usd": "150",
+      "pricing_model": "per_user_quote_uk",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-estate-agents-uk"
+    },
+    {
+      "platform": "Street.co.uk",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "254",
+      "mid_tier_monthly_usd": "443",
+      "upper_tier_monthly_usd": "635",
+      "pricing_model": "per_branch_quote_uk",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_comms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-estate-agents-uk"
+    },
+    {
+      "platform": "Rex CRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "128",
+      "mid_tier_monthly_usd": "160",
+      "upper_tier_monthly_usd": "224",
+      "pricing_model": "per_user_quote_au",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia"
     }
   ]
 }

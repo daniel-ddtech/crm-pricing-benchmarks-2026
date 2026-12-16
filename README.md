@@ -1,20 +1,20 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **157 CRM & field-service platforms** and **200 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **164 CRM & field-service platforms** and **210 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- **[157-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 200-Guide Catalog](https://crmbenchmarks.com/catalog)
+- **[164-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
+- [Complete 210-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
 ## Machine-Readable Data Files
 
-- `crm-pricing-2026-12.csv` — CSV of 157 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
-- `crm-pricing-2026-12.json` — Structured JSON export of the same 157-platform dataset.
+- `crm-pricing-2026-12.csv` — CSV of 164 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
+- `crm-pricing-2026-12.json` — Structured JSON export of the same 164-platform dataset.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## All 157 Verified CRM Platforms (December 2026, USD)
+## All 164 Verified CRM Platforms (December 2026, USD)
 
 | Platform | Entry Tier | Mid Tier | Upper Tier | Pricing Model & Setup Fees | Deep-Dive Benchmark |
 |---|---:|---:|---:|---|---|
@@ -175,10 +175,17 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **ScoreApp** | $39/mo | $99/mo | $149/mo | `scorecard_and_response_caps` (min 1 seat, $0 setup) | [GoHighLevel vs ScoreApp (2026)](https://crmbenchmarks.com/gohighlevel-vs-scoreapp-and-interact) |
 | **Wealthbox** | $65/mo | $85/mo | $119/mo | `per_user_ria_crm` (min 1 seat, $0 setup) | [Best Wealth Advisor CRM (2026)](https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners) |
 | **Redtail CRM** | $39/mo | $59/mo | $99/mo | `per_user_advisor_crm` (min 1 seat, $0 setup) | [Best Wealth Advisor CRM (2026)](https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners) |
+| **Clientify** | $41/mo | $105/mo | $175/mo | `tier_base_plus_seats_eu` (min 1 seat, $0 setup) | [GoHighLevel vs Clientify (2026)](https://crmbenchmarks.com/gohighlevel-vs-clientify) |
+| **Sellsy** | $31/mo | $52/mo | $84/mo | `per_user_annual_fr` (min 2 seats, $0 setup) | [GoHighLevel vs Sellsy (2026)](https://crmbenchmarks.com/gohighlevel-vs-sellsy) |
+| **CentralStationCRM** | $27/mo | $84/mo | $164/mo | `package_user_caps_de` (min 1 seat, $0 setup) | [GoHighLevel vs CentralStationCRM](https://crmbenchmarks.com/gohighlevel-vs-centralstationcrm) |
+| **Holded** | $36/mo | $73/mo | $122/mo | `erp_package_tiers_es` (min 1 seat, $0 setup) | [GoHighLevel vs Holded (2026)](https://crmbenchmarks.com/gohighlevel-vs-holded) |
+| **Alto (Zoopla)** | $113/mo | $113/mo | $150/mo | `per_user_quote_uk` (min 1 seat, $0 setup) | [Best Estate Agent CRM UK (2026)](https://crmbenchmarks.com/best-crm-for-estate-agents-uk) |
+| **Street.co.uk** | $254/mo | $443/mo | $635/mo | `per_branch_quote_uk` (min 1 seat, $0 setup) | [Best Estate Agent CRM UK (2026)](https://crmbenchmarks.com/best-crm-for-estate-agents-uk) |
+| **Rex CRM** | $128/mo | $160/mo | $224/mo | `per_user_quote_au` (min 1 seat, $0 setup) | [Best Real Estate CRM AU (2026)](https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia) |
 
 ---
 
-## Complete Directory of 200 Verified Guides
+## Complete Directory of 210 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
 - [GoHighLevel Pricing in Europe (2026)](https://crmbenchmarks.com/gohighlevel-pricing-europe-germany-france-spain) — European agencies & SMBs in Germany, France, Spain, and Portugal checking EUR pricing, VAT, GDPR compliance, and WhatsApp costs.
@@ -200,6 +207,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [GoHighLevel Content & Reviews AI Cost](https://crmbenchmarks.com/gohighlevel-content-ai-and-reviews-ai-pricing) — How GoHighLevel splits Content AI Assistants (fair-use included) vs Reviews AI Agents (pay-per-use or $50–$97/mo bundles).
 - [GoHighLevel $79 vs $497 Mobile App](https://crmbenchmarks.com/gohighlevel-branded-client-portal-app-vs-white-label-app) — Exact difference between GoHighLevel's $79/mo Branded Client Portal App (end-customers) and $497/mo Agency CRM App.
 - [Agency P&L: 10 vs 50 Clients (2026)](https://crmbenchmarks.com/gohighlevel-pricing-for-marketing-agencies-10-vs-50-clients) — Exact GoHighLevel agency P&L across 5, 10, 25, and 50 active clients: per-client fixed cost and SaaS rebilling break-even.
+- [GoHighLevel GDPR & EU Hosting](https://crmbenchmarks.com/gohighlevel-gdpr-compliance-and-eu-data-hosting) — What EU, German, French, Spanish, Portuguese, and UK teams need to know about GoHighLevel's DPA, SCCs, and US cloud hosting.
 - [GHL A2P 10DLC & SMS Fees](https://crmbenchmarks.com/gohighlevel-a2p-10dlc-and-sms-pricing-guide) — Exact per-segment SMS math, A2P 10DLC carrier registration costs, and monthly spend scenarios.
 - [GHL Pricing: UK, Canada & Australia](https://crmbenchmarks.com/gohighlevel-pricing-uk-canada-australia) — Real GBP, CAD, and AUD total cost breakdown including non-US SMS rates and local number setup.
 - [monday CRM Real Pricing (2026)](https://crmbenchmarks.com/monday-crm-pricing-real-cost) — Exact 3-seat minimum and seat-bracket math (3, 5, 10 users) plus when flat-rate HighLevel beats monday CRM.
@@ -249,6 +257,11 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [Best Canadian Mortgage CRM (2026)](https://crmbenchmarks.com/best-crm-for-mortgage-and-loan-officers-canada) — Canadian mortgage brokers comparing GoHighLevel (~C$135/mo flat, unlimited agents) vs Bonzo ($150 USD/seat) & per-seat tools.
 - [Best Martial Arts & Studio CRM](https://crmbenchmarks.com/best-crm-for-martial-arts-and-fitness-studios) — BJJ, karate, MMA, Pilates, and boxing studios comparing GoHighLevel ($97 flat) vs PushPress, Wodify, Glofox, and Mindbody.
 - [Best Wealth Advisor CRM (2026)](https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners) — Financial planners and RIAs comparing Wealthbox ($65–$119/user) and Redtail ($39–$65/user) against pairing GoHighLevel ($97).
+- [Best Agency CRM Germany (2026)](https://crmbenchmarks.com/best-crm-for-marketing-agencies-germany) — German, Austrian, and Swiss marketing agencies comparing white-label EUR pricing, WhatsApp funnels, and DSGVO compliance.
+- [Best SMB CRM France (2026)](https://crmbenchmarks.com/best-crm-for-small-business-france) — French PMEs and agencies comparing GoHighLevel (~€91/mo flat) against Sellsy, Brevo, and HubSpot on 5-user EUR cost.
+- [Best SMB CRM Spain & Portugal](https://crmbenchmarks.com/best-crm-for-small-business-spain-and-portugal) — Spanish and Portuguese businesses comparing GoHighLevel (~€91/mo flat + WhatsApp) against Clientify, Holded, and HubSpot.
+- [Best Estate Agent CRM UK (2026)](https://crmbenchmarks.com/best-crm-for-estate-agents-uk) — UK estate and letting agencies comparing Alto, Street.co.uk, and Reapit vs GoHighLevel (~£77/mo flat) for valuations.
+- [Best Real Estate CRM AU (2026)](https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia) — Australian real estate agencies comparing Rex, Agentbox, and VaultRE (A$200–A$350/user) vs GoHighLevel (~A$151/mo flat).
 - [Best Med Spa & Dental CRM](https://crmbenchmarks.com/best-crm-for-med-spas-and-dental-clinics) — Real monthly cost for aesthetic clinics and dental practices comparing HighLevel vs Boulevard.
 - [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) — Why independent brokerages use flat-rate $97/mo automation for 12-month buyer nurture and realtor updates.
 - [Best Gym & Fitness Studio CRM](https://crmbenchmarks.com/best-crm-for-gyms-and-fitness-studios) — How boutique gyms convert 6-week challenge and trial leads without paying Mindbody add-on tiers.
@@ -341,6 +354,10 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [GoHighLevel vs WhatConverts (2026)](https://crmbenchmarks.com/gohighlevel-vs-whatconverts) — PPC agencies paying $500 to $1,250+/mo on WhatConverts Agency compare GoHighLevel Unlimited ($297/mo full CRM + tracking).
 - [GoHighLevel vs Chili Piper (2026)](https://crmbenchmarks.com/gohighlevel-vs-chili-piper) — B2B teams comparing Chili Piper's per-seat + platform routing fees against GoHighLevel ($97/mo unlimited round-robin calendars).
 - [GoHighLevel vs ScoreApp (2026)](https://crmbenchmarks.com/gohighlevel-vs-scoreapp-and-interact) — Coaches and consultants comparing ScoreApp ($39–$149/mo capped quiz scorecards) vs GoHighLevel ($97/mo unlimited quizzes & CRM).
+- [GoHighLevel vs Clientify (2026)](https://crmbenchmarks.com/gohighlevel-vs-clientify) — Spanish and Portuguese SMBs and agencies comparing Clientify's per-seat & contact fees vs GoHighLevel (~€91/mo flat).
+- [GoHighLevel vs Sellsy (2026)](https://crmbenchmarks.com/gohighlevel-vs-sellsy) — French SMBs comparing Sellsy's per-seat annual contracts and invoicing bundle vs GoHighLevel (~€91/mo flat).
+- [GoHighLevel vs CentralStationCRM](https://crmbenchmarks.com/gohighlevel-vs-centralstationcrm) — German and DACH teams weighing CentralStationCRM's German-hosted DSGVO packages vs GoHighLevel's automation stack.
+- [GoHighLevel vs Holded (2026)](https://crmbenchmarks.com/gohighlevel-vs-holded) — Spanish PYMEs deciding whether to keep Holded for Verifactu accounting and pair GoHighLevel (~€91/mo) for lead funnels.
 - [GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta) — Direct agency margin comparison: flat-rate GoHighLevel SaaS Mode vs Vendasta wholesale fulfillment.
 - [GoHighLevel vs Kartra](https://crmbenchmarks.com/gohighlevel-vs-kartra) — Why Kartra's 5% Essentials transaction fee and contact tiers push growing businesses to HighLevel.
 - [GoHighLevel vs Kajabi](https://crmbenchmarks.com/gohighlevel-vs-kajabi) — Side-by-side price and feature math comparing HighLevel's unlimited courses & CRM against Kajabi's product caps.
