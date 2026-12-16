@@ -26,7 +26,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Jobber** | $29/mo | $149/mo | $399/mo | `user_tier_bundles` (min 1 seat, $0 setup) | [Jobber Real Monthly Cost (2026)](https://crmbenchmarks.com/jobber-pricing-real-monthly-cost) |
 | **Housecall Pro** | $59/mo | $149/mo | $299/mo | `user_tier_bundles` (min 1 seat, $0 setup) | [Housecall Pro Real Cost (2026)](https://crmbenchmarks.com/housecall-pro-pricing-real-monthly-cost) |
 | **ServiceTitan** | $245/mo | $320/mo | $398/mo | `per_technician_quote` (min 1 seat, $5000 setup) | [ServiceTitan Small-Shop Cost (2026)](https://crmbenchmarks.com/servicetitan-pricing-real-cost-small-contractors) |
-| **Follow Up Boss** | $69/mo | $499/mo | $1000/mo | `per_user_and_team` (min 1 seat, $0 setup) | [Follow Up Boss Pricing & Alternatives (2026)](https://crmbenchmarks.com/follow-up-boss-pricing-and-alternatives) |
+| **Follow Up Boss** | $69/mo | $499/mo | $1000/mo | `team_10_users_mid_or_69_seat` (min 1 seat, $0 setup) | [Follow Up Boss Pricing & Alternatives (2026)](https://crmbenchmarks.com/follow-up-boss-pricing-and-alternatives) |
 | **Vendasta** | $99/mo | $499/mo | $999/mo | `wholesale_min_spend` (min 1 seat, $0 setup) | [GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta) |
 | **Keap** | $299/mo | $320/mo | $450/mo | `base_2_users_plus_39_seat` (min 2 seats, $500 setup) | [GoHighLevel vs Keap](https://crmbenchmarks.com/gohighlevel-vs-keap) |
 | **Kajabi** | $143/mo | $199/mo | $399/mo | `product_and_contact_caps` (min 1 seat, $0 setup) | [GoHighLevel vs Kajabi](https://crmbenchmarks.com/gohighlevel-vs-kajabi) |
@@ -41,8 +41,8 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **DashClicks** | $99/mo | $199/mo | $199/mo | `flat_plus_fulfillment` (min 1 seat, $0 setup) | [Best White-Label Agency CRM](https://crmbenchmarks.com/best-white-label-crm-for-marketing-agencies) |
 | **Workiz** | $225/mo | $275/mo | $325/mo | `quote_team_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Workiz (2026)](https://crmbenchmarks.com/gohighlevel-vs-workiz) |
 | **ServiceM8** | $0/mo | $79/mo | $149/mo | `per_job_unlimited_users` (min 1 seat, $0 setup) | [GoHighLevel vs ServiceM8 (2026)](https://crmbenchmarks.com/gohighlevel-vs-servicem8) |
-| **JobNimbus** | $99/mo | $199/mo | $300/mo | `quote_per_user` (min 1 seat, $0 setup) | [GoHighLevel vs JobNimbus (2026)](https://crmbenchmarks.com/gohighlevel-vs-jobnimbus) |
-| **AccuLynx** | $250/mo | $350/mo | $500/mo | `quote_per_user` (min 1 seat, $0 setup) | [GoHighLevel vs AccuLynx (2026)](https://crmbenchmarks.com/gohighlevel-vs-acculynx) |
+| **JobNimbus** | $99/mo | $199/mo | $300/mo | `quote_team_tier` (min 1 seat, $0 setup) | [GoHighLevel vs JobNimbus (2026)](https://crmbenchmarks.com/gohighlevel-vs-jobnimbus) |
+| **AccuLynx** | $250/mo | $350/mo | $500/mo | `quote_team_tier` (min 1 seat, $0 setup) | [GoHighLevel vs AccuLynx (2026)](https://crmbenchmarks.com/gohighlevel-vs-acculynx) |
 | **AgencyZoom** | $149/mo | $199/mo | $349/mo | `feature_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs AgencyZoom (2026)](https://crmbenchmarks.com/gohighlevel-vs-agencyzoom) |
 | **Better Agency** | $59/mo | $89/mo | $236/mo | `per_seat_plus_49` (min 1 seat, $0 setup) | [Best Insurance Agent CRM](https://crmbenchmarks.com/best-crm-for-insurance-agents) |
 | **Shape CRM** | $119/mo | $119/mo | $119/mo | `per_user` (min 1 seat, $0 setup) | [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) |
@@ -53,7 +53,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Yardbook** | $0/mo | $35/mo | $50/mo | `flat_business_tiers` (min 1 seat, $0 setup) | [Best Landscaping & Lawn Care CRM (2026)](https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care) |
 | **GorillaDesk** | $49/mo | $99/mo | $149/mo | `per_route_unlimited_office` (min 1 seat, $0 setup) | [GoHighLevel vs GorillaDesk (2026)](https://crmbenchmarks.com/gohighlevel-vs-gorilladesk) |
 | **FieldRoutes** | $350/mo | $550/mo | $900/mo | `active_customer_quote` (min 1 seat, $500 setup) | [GoHighLevel vs FieldRoutes (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldroutes) |
-| **FieldPulse** | $89/mo | $179/mo | $299/mo | `quote_base_plus_per_user` (min 1 seat, $250 setup) | [GoHighLevel vs FieldPulse (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldpulse) |
+| **FieldPulse** | $89/mo | $179/mo | $299/mo | `quote_base_tier_plus_seats` (min 1 seat, $250 setup) | [GoHighLevel vs FieldPulse (2026)](https://crmbenchmarks.com/gohighlevel-vs-fieldpulse) |
 | **SmartMoving** | $299/mo | $399/mo | $699/mo | `base_plus_seats_crew` (min 1 seat, $0 setup) | [Best Moving Company CRM (2026)](https://crmbenchmarks.com/best-crm-for-moving-companies) |
 | **Supermove** | $450/mo | $750/mo | $1200/mo | `quote_per_fleet_truck` (min 1 seat, $0 setup) | [Best Moving Company CRM (2026)](https://crmbenchmarks.com/best-crm-for-moving-companies) |
 | **Buildium** | $65/mo | $202/mo | $420/mo | `tiered_plus_doors` (min 1 seat, $0 setup) | [Best Property Management CRM (2026)](https://crmbenchmarks.com/best-crm-for-property-management) |
@@ -70,12 +70,12 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Birdeye** | $299/mo | $399/mo | $449/mo | `per_location_annual_quote` (min 1 seat, $250 setup) | [Birdeye Pricing & Alternatives (2026)](https://crmbenchmarks.com/birdeye-pricing-and-alternatives) |
 | **HoneyBook** | $29/mo | $49/mo | $109/mo | `flat_tiers_1_2_unlimited` (min 1 seat, $0 setup) | [HoneyBook & Dubsado Alternatives (2026)](https://crmbenchmarks.com/honeybook-and-dubsado-alternatives) |
 | **Dubsado** | $35/mo | $55/mo | $95/mo | `per_brand_plus_users` (min 1 seat, $0 setup) | [HoneyBook & Dubsado Alternatives (2026)](https://crmbenchmarks.com/honeybook-and-dubsado-alternatives) |
-| **Roofr** | $0/mo | $149/mo | $349/mo | `tier_plus_per_report` (min 1 seat, $0 setup) | [Best Roofing CRM Software](https://crmbenchmarks.com/best-crm-for-roofers) |
+| **Roofr** | $0/mo | $149/mo | $349/mo | `tier_plus_report_credits` (min 1 seat, $0 setup) | [Best Roofing CRM Software](https://crmbenchmarks.com/best-crm-for-roofers) |
 | **Service Fusion** | $259/mo | $399/mo | $649/mo | `flat_unlimited_users` (min 1 seat, $0 setup) | [GoHighLevel vs Service Fusion](https://crmbenchmarks.com/gohighlevel-vs-servicefusion) |
 | **Markate** | $40/mo | $50/mo | $100/mo | `base_plus_5_employee` (min 1 seat, $0 setup) | [GoHighLevel vs Markate (2026)](https://crmbenchmarks.com/gohighlevel-vs-markate) |
 | **InsuredMine** | $109/mo | $118/mo | $149/mo | `per_user_plus_ams_setup` (min 1 seat, $250 setup) | [Best Insurance Agent CRM](https://crmbenchmarks.com/best-crm-for-insurance-agents) |
 | **BNTouch** | $165/mo | $475/mo | $950/mo | `solo_or_95_user_team` (min 1 seat, $125 setup) | [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) |
-| **Bonzo** | $150/mo | $200/mo | $750/mo | `per_seat_conversational` (min 1 seat, $0 setup) | [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) |
+| **Bonzo** | $150/mo | $200/mo | $750/mo | `team_tier_conversational` (min 1 seat, $0 setup) | [Best Mortgage Broker CRM](https://crmbenchmarks.com/best-crm-for-mortgage-brokers) |
 | **CallRail** | $50/mo | $145/mo | $215/mo | `base_plus_95_voice_assist` (min 1 seat, $0 setup) | [GoHighLevel vs CallRail (2026)](https://crmbenchmarks.com/gohighlevel-vs-callrail) |
 | **Smith.ai** | $150/mo | $300/mo | $900/mo | `per_call_bundle_ai_or_live` (min 1 seat, $0 setup) | [GoHighLevel vs Smith.ai & Ruby](https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby) |
 | **Freshsales** | $9/mo | $39/mo | $59/mo | `per_user_annual` (min 1 seat, $0 setup) | [GoHighLevel vs Freshsales & Zendesk Sell](https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales) |
@@ -89,7 +89,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Calendly** | $0/mo | $10/mo | $16/mo | `per_seat_annual` (min 1 seat, $0 setup) | [GoHighLevel vs Calendly & Acuity (2026)](https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity) |
 | **Acuity Scheduling** | $16/mo | $27/mo | $49/mo | `calendar_count_tiers_annual` (min 1 seat, $0 setup) | [GoHighLevel vs Calendly & Acuity (2026)](https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity) |
 | **Tradify** | $47/mo | $51/mo | $61/mo | `per_user_trade_app` (min 1 seat, $0 setup) | [GoHighLevel vs Tradify (2026)](https://crmbenchmarks.com/gohighlevel-vs-tradify) |
-| **Simpro** | $150/mo | $225/mo | $300/mo | `quote_per_user_enterprise` (min 1 seat, $5000 setup) | [GoHighLevel vs Simpro (2026)](https://crmbenchmarks.com/gohighlevel-vs-simpro) |
+| **Simpro** | $150/mo | $225/mo | $300/mo | `quote_enterprise_team_tier` (min 1 seat, $5000 setup) | [GoHighLevel vs Simpro (2026)](https://crmbenchmarks.com/gohighlevel-vs-simpro) |
 | **Brevo** | $9/mo | $18/mo | $499/mo | `email_volume_and_pro_tier` (min 1 seat, $0 setup) | [GoHighLevel vs Brevo (2026)](https://crmbenchmarks.com/gohighlevel-vs-brevo) |
 | **Capsule CRM** | $18/mo | $36/mo | $54/mo | `per_user_annual_uk` (min 1 seat, $0 setup) | [GoHighLevel vs Insightly & Capsule CRM](https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm) |
 | **Skool** | $9/mo | $99/mo | $99/mo | `per_group_plus_tx_fee` (min 1 seat, $0 setup) | [GoHighLevel vs Skool & Circle (2026)](https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle) |
@@ -105,7 +105,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Thryv** | $99/mo | $399/mo | $799/mo | `flat_smb_bundles` (min 1 seat, $0 setup) | [GoHighLevel vs Thryv (2026)](https://crmbenchmarks.com/gohighlevel-vs-thryv) |
 | **Lofty (Chime)** | $449/mo | $700/mo | $1500/mo | `quote_solo_or_team` (min 1 seat, $299 setup) | [GoHighLevel vs Lofty (Chime) (2026)](https://crmbenchmarks.com/gohighlevel-vs-lofty-chime) |
 | **Lone Wolf Relationships (LionDesk)** | $49/mo | $99/mo | $149/mo | `per_user_real_estate_migration` (min 1 seat, $0 setup) | [LionDesk Alternatives (2026)](https://crmbenchmarks.com/liondesk-alternatives-and-migration-guide) |
-| **Mangomint** | $120/mo | $170/mo | $375/mo | `location_plus_per_user_and_sms` (min 1 seat, $0 setup) | [GoHighLevel vs Mangomint (2026)](https://crmbenchmarks.com/gohighlevel-vs-mangomint) |
+| **Mangomint** | $120/mo | $170/mo | $375/mo | `location_tier_plus_sms` (min 1 seat, $0 setup) | [GoHighLevel vs Mangomint (2026)](https://crmbenchmarks.com/gohighlevel-vs-mangomint) |
 | **NexHealth** | $350/mo | $550/mo | $900/mo | `quote_modular_practice` (min 1 seat, $500 setup) | [GoHighLevel vs NexHealth (2026)](https://crmbenchmarks.com/gohighlevel-vs-nexhealth) |
 | **NiceJob** | $95/mo | $135/mo | $135/mo | `flat_reviews_only` (min 1 seat, $0 setup) | [GoHighLevel vs NiceJob (2026)](https://crmbenchmarks.com/gohighlevel-vs-nicejob) |
 | **ManyChat** | $17/mo | $39/mo | $199/mo | `active_contact_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs ManyChat (2026)](https://crmbenchmarks.com/gohighlevel-vs-manychat) |
@@ -129,7 +129,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 | **Drip** | $39/mo | $89/mo | $154/mo | `subscriber_tier_ecommerce` (min 1 seat, $0 setup) | [GoHighLevel vs AWeber & Drip (2026)](https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip) |
 | **Buildertrend** | $399/mo | $799/mo | $1099/mo | `quote_annual_volume_unlimited_users` (min 1 seat, $0 setup) | [GoHighLevel vs Buildertrend (2026)](https://crmbenchmarks.com/gohighlevel-vs-buildertrend) |
 | **Kickserv** | $60/mo | $119/mo | $199/mo | `user_tier_bundles` (min 1 seat, $0 setup) | [GoHighLevel vs Kickserv (2026)](https://crmbenchmarks.com/gohighlevel-vs-kickserv) |
-| **ServiceMonster** | $129/mo | $149/mo | $250/mo | `base_plus_15_per_user` (min 1 seat, $0 setup) | [GoHighLevel vs ServiceMonster (2026)](https://crmbenchmarks.com/gohighlevel-vs-servicemonster) |
+| **ServiceMonster** | $129/mo | $149/mo | $250/mo | `base_tier_plus_15_seat` (min 1 seat, $0 setup) | [GoHighLevel vs ServiceMonster (2026)](https://crmbenchmarks.com/gohighlevel-vs-servicemonster) |
 | **Skimmer** | $49/mo | $98/mo | $300/mo | `per_serviced_pool_location` (min 1 seat, $0 setup) | [Best Pool Service CRM (2026)](https://crmbenchmarks.com/best-crm-for-pool-service-companies) |
 | **Perspective Funnels** | $59/mo | $147/mo | $297/mo | `funnel_and_lead_cap_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Perspective Funnels](https://crmbenchmarks.com/gohighlevel-vs-perspective-funnels) |
 | **Instapage** | $99/mo | $199/mo | $299/mo | `traffic_cap_landing_pages` (min 1 seat, $0 setup) | [GoHighLevel vs Instapage (2026)](https://crmbenchmarks.com/gohighlevel-vs-instapage) |

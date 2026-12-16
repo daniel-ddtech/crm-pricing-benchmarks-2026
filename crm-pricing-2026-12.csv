@@ -7,7 +7,7 @@ ClickFunnels,2026-12-13,USD,97,197,297,flat_feature_tiers,1,0,no,https://crmbenc
 Jobber,2026-12-15,USD,29,149,399,user_tier_bundles,1,0,grow_tier_only,https://crmbenchmarks.com/jobber-pricing-real-monthly-cost
 Housecall Pro,2026-12-15,USD,59,149,299,user_tier_bundles,1,0,limited_addon,https://crmbenchmarks.com/housecall-pro-pricing-real-monthly-cost
 ServiceTitan,2026-12-15,USD,245,320,398,per_technician_quote,1,5000,enterprise_addon,https://crmbenchmarks.com/servicetitan-pricing-real-cost-small-contractors
-Follow Up Boss,2026-12-15,USD,69,499,1000,per_user_and_team,1,0,addon_dialer,https://crmbenchmarks.com/follow-up-boss-pricing-and-alternatives
+Follow Up Boss,2026-12-15,USD,69,499,1000,team_10_users_mid_or_69_seat,1,0,addon_dialer,https://crmbenchmarks.com/follow-up-boss-pricing-and-alternatives
 Vendasta,2026-12-13,USD,99,499,999,wholesale_min_spend,1,0,marketplace_addon,https://crmbenchmarks.com/gohighlevel-vs-vendasta
 Keap,2026-12-13,USD,299,320,450,base_2_users_plus_39_seat,2,500,yes_limited,https://crmbenchmarks.com/gohighlevel-vs-keap
 Kajabi,2026-12-13,USD,143,199,399,product_and_contact_caps,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-kajabi
@@ -22,8 +22,8 @@ Systeme.io,2026-12-13,USD,0,17,97,contact_and_funnel_caps,1,0,no,https://crmbenc
 DashClicks,2026-12-13,USD,99,199,199,flat_plus_fulfillment,1,0,addon,https://crmbenchmarks.com/best-white-label-crm-for-marketing-agencies
 Workiz,2026-12-15,USD,225,275,325,quote_team_tiers,1,0,builtin_phone,https://crmbenchmarks.com/gohighlevel-vs-workiz
 ServiceM8,2026-12-15,USD,0,79,149,per_job_unlimited_users,1,0,yes_builtin,https://crmbenchmarks.com/gohighlevel-vs-servicem8
-JobNimbus,2026-12-15,USD,99,199,300,quote_per_user,1,0,addon_comms,https://crmbenchmarks.com/gohighlevel-vs-jobnimbus
-AccuLynx,2026-12-15,USD,250,350,500,quote_per_user,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-acculynx
+JobNimbus,2026-12-15,USD,99,199,300,quote_team_tier,1,0,addon_comms,https://crmbenchmarks.com/gohighlevel-vs-jobnimbus
+AccuLynx,2026-12-15,USD,250,350,500,quote_team_tier,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-acculynx
 AgencyZoom,2026-12-15,USD,149,199,349,feature_tiers,1,0,yes_pc_insurance,https://crmbenchmarks.com/gohighlevel-vs-agencyzoom
 Better Agency,2026-12-13,USD,59,89,236,per_seat_plus_49,1,0,yes_pc_insurance,https://crmbenchmarks.com/best-crm-for-insurance-agents
 Shape CRM,2026-12-13,USD,119,119,119,per_user,1,0,yes_builtin,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
@@ -34,7 +34,7 @@ LMN,2026-12-15,USD,297,598,648,bundled_crew_licenses,1,797,no,https://crmbenchma
 Yardbook,2026-12-15,USD,0,35,50,flat_business_tiers,1,0,business_tier,https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care
 GorillaDesk,2026-12-15,USD,49,99,149,per_route_unlimited_office,1,0,pro_tier,https://crmbenchmarks.com/gohighlevel-vs-gorilladesk
 FieldRoutes,2026-12-16,USD,350,550,900,active_customer_quote,1,500,marketing_pro_addon,https://crmbenchmarks.com/gohighlevel-vs-fieldroutes
-FieldPulse,2026-12-15,USD,89,179,299,quote_base_plus_per_user,1,250,addon,https://crmbenchmarks.com/gohighlevel-vs-fieldpulse
+FieldPulse,2026-12-15,USD,89,179,299,quote_base_tier_plus_seats,1,250,addon,https://crmbenchmarks.com/gohighlevel-vs-fieldpulse
 SmartMoving,2026-12-15,USD,299,399,699,base_plus_seats_crew,1,0,builtin_higher_tier,https://crmbenchmarks.com/best-crm-for-moving-companies
 Supermove,2026-12-15,USD,450,750,1200,quote_per_fleet_truck,1,0,ai_addon,https://crmbenchmarks.com/best-crm-for-moving-companies
 Buildium,2026-12-15,USD,65,202,420,tiered_plus_doors,1,0,no,https://crmbenchmarks.com/best-crm-for-property-management
@@ -51,12 +51,12 @@ Podium,2026-12-15,USD,399,599,899,per_location_12mo_contract,1,500,yes_local_inb
 Birdeye,2026-12-15,USD,299,399,449,per_location_annual_quote,1,250,yes_messaging,https://crmbenchmarks.com/birdeye-pricing-and-alternatives
 HoneyBook,2026-12-15,USD,29,49,109,flat_tiers_1_2_unlimited,1,0,no,https://crmbenchmarks.com/honeybook-and-dubsado-alternatives
 Dubsado,2026-12-15,USD,35,55,95,per_brand_plus_users,1,0,no,https://crmbenchmarks.com/honeybook-and-dubsado-alternatives
-Roofr,2026-12-15,USD,0,149,349,tier_plus_per_report,1,0,no,https://crmbenchmarks.com/best-crm-for-roofers
+Roofr,2026-12-15,USD,0,149,349,tier_plus_report_credits,1,0,no,https://crmbenchmarks.com/best-crm-for-roofers
 Service Fusion,2026-12-16,USD,259,399,649,flat_unlimited_users,1,0,addon_voice,https://crmbenchmarks.com/gohighlevel-vs-servicefusion
 Markate,2026-12-15,USD,40,50,100,base_plus_5_employee,1,0,basic_sms,https://crmbenchmarks.com/gohighlevel-vs-markate
 InsuredMine,2026-12-15,USD,109,118,149,per_user_plus_ams_setup,1,250,yes_insurance,https://crmbenchmarks.com/best-crm-for-insurance-agents
 BNTouch,2026-12-15,USD,165,475,950,solo_or_95_user_team,1,125,yes_mortgage,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
-Bonzo,2026-12-15,USD,150,200,750,per_seat_conversational,1,0,yes_mortgage_sms,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
+Bonzo,2026-12-15,USD,150,200,750,team_tier_conversational,1,0,yes_mortgage_sms,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
 CallRail,2026-12-16,USD,50,145,215,base_plus_95_voice_assist,1,0,yes_call_tracking,https://crmbenchmarks.com/gohighlevel-vs-callrail
 Smith.ai,2026-12-16,USD,150,300,900,per_call_bundle_ai_or_live,1,0,intake_sync_only,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
 Freshsales,2026-12-16,USD,9,39,59,per_user_annual,1,0,addon_phone,https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales
@@ -70,7 +70,7 @@ Klaviyo,2026-12-16,USD,30,150,700,active_profile_tiers,1,0,separate_sms_credits,
 Calendly,2026-12-15,USD,0,10,16,per_seat_annual,1,0,basic_reminders_only,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
 Acuity Scheduling,2026-12-15,USD,16,27,49,calendar_count_tiers_annual,1,0,one_way_reminders,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
 Tradify,2026-12-15,USD,47,51,61,per_user_trade_app,1,0,basic_job_texts,https://crmbenchmarks.com/gohighlevel-vs-tradify
-Simpro,2026-12-15,USD,150,225,300,quote_per_user_enterprise,1,5000,addon,https://crmbenchmarks.com/gohighlevel-vs-simpro
+Simpro,2026-12-15,USD,150,225,300,quote_enterprise_team_tier,1,5000,addon,https://crmbenchmarks.com/gohighlevel-vs-simpro
 Brevo,2026-12-15,USD,9,18,499,email_volume_and_pro_tier,1,0,prepaid_credits,https://crmbenchmarks.com/gohighlevel-vs-brevo
 Capsule CRM,2026-12-16,USD,18,36,54,per_user_annual_uk,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm
 Skool,2026-12-15,USD,9,99,99,per_group_plus_tx_fee,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle
@@ -86,7 +86,7 @@ Insightly CRM,2026-12-16,USD,29,49,99,per_user_annual_only,1,0,no_third_party,ht
 Thryv,2026-12-15,USD,99,399,799,flat_smb_bundles,1,0,yes_inbox,https://crmbenchmarks.com/gohighlevel-vs-thryv
 Lofty (Chime),2026-12-15,USD,449,700,1500,quote_solo_or_team,1,299,yes_ai_addon,https://crmbenchmarks.com/gohighlevel-vs-lofty-chime
 Lone Wolf Relationships (LionDesk),2026-12-15,USD,49,99,149,per_user_real_estate_migration,1,0,yes_sms_credits,https://crmbenchmarks.com/liondesk-alternatives-and-migration-guide
-Mangomint,2026-12-15,USD,120,170,375,location_plus_per_user_and_sms,1,0,addon_70_per_line,https://crmbenchmarks.com/gohighlevel-vs-mangomint
+Mangomint,2026-12-15,USD,120,170,375,location_tier_plus_sms,1,0,addon_70_per_line,https://crmbenchmarks.com/gohighlevel-vs-mangomint
 NexHealth,2026-12-15,USD,350,550,900,quote_modular_practice,1,500,yes_patient_messaging,https://crmbenchmarks.com/gohighlevel-vs-nexhealth
 NiceJob,2026-12-15,USD,95,135,135,flat_reviews_only,1,0,review_invites_only,https://crmbenchmarks.com/gohighlevel-vs-nicejob
 ManyChat,2026-12-15,USD,17,39,199,active_contact_tiers,1,0,meta_dm_and_sms_addon,https://crmbenchmarks.com/gohighlevel-vs-manychat
@@ -110,7 +110,7 @@ AWeber,2026-12-15,USD,15,30,150,subscriber_tier_email,1,0,no,https://crmbenchmar
 Drip,2026-12-15,USD,39,89,154,subscriber_tier_ecommerce,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-aweber-and-drip
 Buildertrend,2026-12-15,USD,399,799,1099,quote_annual_volume_unlimited_users,1,0,no_marketing_sms,https://crmbenchmarks.com/gohighlevel-vs-buildertrend
 Kickserv,2026-12-15,USD,60,119,199,user_tier_bundles,1,0,basic_job_alerts,https://crmbenchmarks.com/gohighlevel-vs-kickserv
-ServiceMonster,2026-12-15,USD,129,149,250,base_plus_15_per_user,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-servicemonster
+ServiceMonster,2026-12-15,USD,129,149,250,base_tier_plus_15_seat,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-servicemonster
 Skimmer,2026-12-15,USD,49,98,300,per_serviced_pool_location,1,0,service_alerts,https://crmbenchmarks.com/best-crm-for-pool-service-companies
 Perspective Funnels,2026-12-15,USD,59,147,297,funnel_and_lead_cap_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-perspective-funnels
 Instapage,2026-12-15,USD,99,199,299,traffic_cap_landing_pages,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-instapage
