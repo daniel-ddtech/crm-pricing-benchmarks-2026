@@ -163,3 +163,14 @@ Holded,2026-12-16,USD,36,73,122,erp_package_tiers_es,1,0,no,https://crmbenchmark
 Alto (Zoopla),2026-12-16,USD,113,113,150,per_user_quote_uk,1,0,addon_sms,https://crmbenchmarks.com/best-crm-for-estate-agents-uk
 Street.co.uk,2026-12-16,USD,254,443,635,per_branch_quote_uk,1,0,addon_comms,https://crmbenchmarks.com/best-crm-for-estate-agents-uk
 Rex CRM,2026-12-16,USD,128,160,224,per_user_quote_au,1,0,addon_sms,https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia
+ClickUp,2026-12-16,USD,7,12,17,per_user_annual,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-clickup
+Notion,2026-12-16,USD,10,20,25,per_seat_annual,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-notion-crm
+Airtable,2026-12-16,USD,20,45,60,per_seat_editor_annual,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-airtable-crm
+RingCentral RingEX,2026-12-16,USD,20,25,35,per_user_annual_voip,1,0,capped_25_to_200_sms,https://crmbenchmarks.com/gohighlevel-vs-ringcentral-and-dialpad
+Dialpad Connect,2026-12-16,USD,15,25,39,per_user_annual_voip,1,0,yes_local_sms,https://crmbenchmarks.com/gohighlevel-vs-ringcentral-and-dialpad
+Aircall,2026-12-16,USD,30,50,70,per_user_3_seat_min,3,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-aircall
+BookingKoala,2026-12-16,USD,27,57,197,provider_tier_bundles,1,0,basic_reminders,https://crmbenchmarks.com/gohighlevel-vs-bookingkoala
+Houzz Pro,2026-12-16,USD,99,199,399,tier_plus_50_extra_seat,1,0,teams_front_desk,https://crmbenchmarks.com/gohighlevel-vs-houzz-pro
+FieldRoutes,2026-12-16,USD,350,550,900,active_customer_quote,1,500,marketing_pro_addon,https://crmbenchmarks.com/gohighlevel-vs-fieldroutes
+SingleOps,2026-12-16,USD,200,350,500,tier_plus_office_seats,1,500,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
+Aspire Software,2026-12-16,USD,920,1300,3000,revenue_quote_unlimited_users,1,1500,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
