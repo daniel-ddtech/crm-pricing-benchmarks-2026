@@ -1,10 +1,10 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **215 CRM & field-service platforms** and **275 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **215 CRM & field-service platforms** and **285 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
 - **[215-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 275-Guide Catalog](https://crmbenchmarks.com/catalog)
+- [Complete 285-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
@@ -236,7 +236,7 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 
 ---
 
-## Complete Directory of 275 Verified Guides
+## Complete Directory of 285 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
 - [CRM Software Cost: Per-User vs Flat-Rate](https://crmbenchmarks.com/crm-cost-per-user-vs-flat-rate-pricing) — Real Year-1 CRM cost math for 1, 5, 10, and 25 users across per-seat CRMs (HubSpot, Salesforce, monday) vs flat-rate GoHighLevel.
@@ -344,6 +344,16 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [Best White-Label Agency CRM](https://crmbenchmarks.com/best-white-label-crm-for-marketing-agencies) — Real unit economics for agencies reselling white-label CRM & automation across 5 to 50 clients.
 
 ### Head-to-Head Comparisons & Switcher Guides ([Comparisons Hub](https://crmbenchmarks.com/comparisons))
+- [Zenoti Pricing & Alternatives (2026)](https://crmbenchmarks.com/zenoti-pricing-and-alternatives) — Real Zenoti total costs (~$300–$600+/loc, $1k–$5k setup per center & 60-day auto-renewal clauses) vs $97/mo flat GoHighLevel (3 locations).
+- [Lawmatics Pricing & Alternatives (2026)](https://crmbenchmarks.com/lawmatics-pricing-and-alternatives) — Real Lawmatics total cost (mandatory 3-user floor, 500-contact/10-workflow Essential caps & $500–$1,500+ setup) vs $97/mo flat GoHighLevel.
+- [Buildertrend Pricing & Alternatives (2026)](https://crmbenchmarks.com/buildertrend-pricing-and-alternatives) — Real Buildertrend tier math ($399–$1,099+/mo, $8k–$12k+/yr, no free trial & CRM gated to Complete) vs $97/mo flat GoHighLevel.
+- [Lofty (Chime) Pricing & Alternatives (2026)](https://crmbenchmarks.com/lofty-chime-pricing-and-alternatives) — Real Lofty (Chime) total costs (~$449 Core to $1,500+ Enterprise, $299–$2,000 setup, $60+ AI ISA & 20% ad fee) vs $97/mo flat GoHighLevel.
+- [BoldTrail (kvCORE) Pricing & Alternatives](https://crmbenchmarks.com/boldtrail-kvcore-pricing-and-alternatives) — Real BoldTrail / kvCORE costs (~$499/mo solo, BASE/PLUS/PRO team quotes, $500–$5,000 setup & 12-mo contracts) vs $97/mo GoHighLevel.
+- [Workiz Pricing & Alternatives (2026)](https://crmbenchmarks.com/workiz-pricing-and-alternatives) — Real quote-only Workiz costs (~$225–$325+/mo on annual contracts + 5–30 automation caps & Genius AI add-ons) vs $97/mo flat GoHighLevel.
+- [Boulevard Pricing & Alternatives (2026)](https://crmbenchmarks.com/boulevard-pricing-and-alternatives) — Verified Boulevard per-location pricing ($143–$416/mo/loc + $65 forms & $45 ePrescribe) vs $97/mo GoHighLevel for med spas & salons.
+- [Kartra Pricing & Alternatives (2026)](https://crmbenchmarks.com/kartra-pricing-and-alternatives) — Verified Kartra tiers ($59 Essentials with 5% tx fee & 500 contacts up to $549 Pro) and auto-upgrade traps vs $97/mo unlimited GoHighLevel.
+- [Zoho CRM Pricing & Alternatives (2026)](https://crmbenchmarks.com/zoho-crm-pricing-and-alternatives) — Verified Zoho CRM per-user tiers ($14 Standard to $52 Ultimate/user + SMS, Campaigns & Bookings add-ons) vs $97/mo flat GoHighLevel.
+- [Close CRM Pricing & Alternatives (2026)](https://crmbenchmarks.com/close-crm-pricing-and-alternatives) — Real Close CRM per-seat math ($35 Essentials with no workflows; $99 Growth / $139 Scale/user + usage) vs $97/mo flat GoHighLevel.
 - [Salesforce SMB Pricing & Alternatives (2026)](https://crmbenchmarks.com/salesforce-pricing-for-small-business-alternatives) — Real Salesforce SMB cost math ($25/u Starter, $100/u Pro Suite annual, $195/u Core + AppExchange add-ons) vs $97/mo flat GoHighLevel.
 - [Keap Pricing & Alternatives (2026)](https://crmbenchmarks.com/keap-pricing-and-alternatives) — Real Keap total cost ($320/mo base for 2 users, $39/extra seat, contact overages & $499–$1,500 setup fee) vs $97/mo flat GoHighLevel.
 - [ClickFunnels Pricing & Alternatives (2026)](https://crmbenchmarks.com/clickfunnels-pricing-and-alternatives) — Verified ClickFunnels 2026 tiers ($97 Launch, $197 Scale, $297 Optimize + user/contact caps) vs $97/mo GoHighLevel with full CRM & 2-way SMS.
