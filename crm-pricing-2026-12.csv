@@ -129,3 +129,17 @@ PipelinePRO,2026-12-15,USD,37,67,97,lifetime_whitelabel_wrapper_plus_addons,1,0,
 Omnisend,2026-12-15,USD,16,59,132,contact_tier_ecommerce_email_sms,1,0,addon_sms_credits,https://crmbenchmarks.com/gohighlevel-vs-omnisend
 Constant Contact,2026-12-15,USD,12,35,80,contact_tier_email,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-constant-contact
 Campaign Monitor,2026-12-15,USD,13,31,171,contact_tier_email_agency,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-campaign-monitor
+Apollo.io,2026-12-16,USD,49,79,119,per_seat_plus_credits,1,0,no_dialer_only,https://crmbenchmarks.com/gohighlevel-vs-apollo-io
+Instantly.ai,2026-12-16,USD,47,97,358,outreach_volume_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-lemlist-and-instantly
+lemlist,2026-12-16,USD,69,109,150,flat_email_or_per_user_multichannel,1,0,multichannel_tier,https://crmbenchmarks.com/gohighlevel-vs-lemlist-and-instantly
+Typeform,2026-12-16,USD,39,79,129,monthly_response_cap_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-typeform-and-jotform
+Jotform,2026-12-16,USD,39,49,129,submission_and_storage_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-typeform-and-jotform
+Webflow,2026-12-16,USD,14,23,39,per_site_plus_workspace_seats,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-webflow-and-squarespace
+Podia,2026-12-16,USD,42,84,150,creator_tiers_5pct_mover,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-podia-and-thinkific
+Thinkific,2026-12-16,USD,36,74,149,course_and_community_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-podia-and-thinkific
+SamCart,2026-12-16,USD,79,199,319,checkout_tier_upsells_pro,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-samcart-and-thrivecart
+ThriveCart,2026-12-16,USD,37,67,495,subscription_or_lifetime_checkout,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-samcart-and-thrivecart
+Streak CRM,2026-12-16,USD,49,69,129,per_user_gmail_crm,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-streak-and-folk
+Folk CRM,2026-12-16,USD,24,48,80,per_user_relationship_crm,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-streak-and-folk
+Cliniko,2026-12-16,USD,45,95,295,practitioner_bracket_allied_health,1,0,payg_sms_reminders,https://crmbenchmarks.com/gohighlevel-vs-cliniko-and-halaxy
+Halaxy,2026-12-16,USD,0,45,120,freemium_plus_credit_wallet,1,0,payg_credit_sms,https://crmbenchmarks.com/gohighlevel-vs-cliniko-and-halaxy
