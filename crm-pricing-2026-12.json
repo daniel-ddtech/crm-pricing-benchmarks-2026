@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 144,
+  "platformCount": 157,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -696,16 +696,16 @@
     },
     {
       "platform": "Service Fusion",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
-      "entry_tier_monthly_usd": "220",
-      "mid_tier_monthly_usd": "339",
-      "upper_tier_monthly_usd": "552",
+      "entry_tier_monthly_usd": "259",
+      "mid_tier_monthly_usd": "399",
+      "upper_tier_monthly_usd": "649",
       "pricing_model": "flat_unlimited_users",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "addon_voice",
-      "guide_url": "https://crmbenchmarks.com/jobber-and-servicetitan-alternatives"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-servicefusion"
     },
     {
       "platform": "Markate",
@@ -761,7 +761,7 @@
     },
     {
       "platform": "CallRail",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "50",
       "mid_tier_monthly_usd": "145",
@@ -770,7 +770,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "yes_call_tracking",
-      "guide_url": "https://crmbenchmarks.com/best-missed-call-text-back-software"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-callrail"
     },
     {
       "platform": "Smith.ai",
@@ -1229,7 +1229,7 @@
     },
     {
       "platform": "Fergus",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "53",
       "mid_tier_monthly_usd": "77",
@@ -1238,7 +1238,7 @@
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "basic_job_texts",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-tradies-new-zealand"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-fergus"
     },
     {
       "platform": "Scorpion Marketing",
@@ -1876,6 +1876,175 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "payg_credit_sms",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-cliniko-and-halaxy"
+    },
+    {
+      "platform": "Commusoft",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "250",
+      "mid_tier_monthly_usd": "450",
+      "upper_tier_monthly_usd": "750",
+      "pricing_model": "quote_annual_per_license_6min",
+      "seat_minimum": "6",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "addon_comms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-commusoft"
+    },
+    {
+      "platform": "Real Geeks",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "399",
+      "mid_tier_monthly_usd": "599",
+      "upper_tier_monthly_usd": "899",
+      "pricing_model": "12mo_contract_plus_500_setup",
+      "seat_minimum": "2",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "addon_49_geek_ai",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-real-geeks-and-cinc"
+    },
+    {
+      "platform": "CINC",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "1000",
+      "mid_tier_monthly_usd": "1300",
+      "upper_tier_monthly_usd": "1800",
+      "pricing_model": "quote_real_estate_leadgen",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "addon_dialer_ai",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-real-geeks-and-cinc"
+    },
+    {
+      "platform": "Lawmatics",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "299",
+      "mid_tier_monthly_usd": "499",
+      "upper_tier_monthly_usd": "899",
+      "pricing_model": "quote_annual_3user_min",
+      "seat_minimum": "3",
+      "mandatory_onboarding_usd": "1500",
+      "native_2way_sms": "sms_tier_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-lawmatics"
+    },
+    {
+      "platform": "MyCase",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "50",
+      "mid_tier_monthly_usd": "100",
+      "upper_tier_monthly_usd": "130",
+      "pricing_model": "per_user_legal_suite",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "pro_tier_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-mycase-and-filevine"
+    },
+    {
+      "platform": "Wodify",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "99",
+      "mid_tier_monthly_usd": "199",
+      "upper_tier_monthly_usd": "299",
+      "pricing_model": "gym_tier_plus_payments",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "basic_member_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-wodify-and-pushpress"
+    },
+    {
+      "platform": "PushPress",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "0",
+      "mid_tier_monthly_usd": "159",
+      "upper_tier_monthly_usd": "229",
+      "pricing_model": "flat_gym_plus_grow_addon",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "grow_crm_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-wodify-and-pushpress"
+    },
+    {
+      "platform": "ABC Glofox",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "275",
+      "mid_tier_monthly_usd": "375",
+      "upper_tier_monthly_usd": "625",
+      "pricing_model": "boutique_studio_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "overage_sms_fees",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-glofox-and-marianatek"
+    },
+    {
+      "platform": "WhatConverts",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "30",
+      "mid_tier_monthly_usd": "100",
+      "upper_tier_monthly_usd": "500",
+      "pricing_model": "lead_tracking_and_agency_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "tracking_only",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-whatconverts"
+    },
+    {
+      "platform": "Chili Piper",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "23",
+      "mid_tier_monthly_usd": "45",
+      "upper_tier_monthly_usd": "3500",
+      "pricing_model": "per_user_plus_platform_fee",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-chili-piper"
+    },
+    {
+      "platform": "ScoreApp",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "39",
+      "mid_tier_monthly_usd": "99",
+      "upper_tier_monthly_usd": "149",
+      "pricing_model": "scorecard_and_response_caps",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-scoreapp-and-interact"
+    },
+    {
+      "platform": "Wealthbox",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "65",
+      "mid_tier_monthly_usd": "85",
+      "upper_tier_monthly_usd": "119",
+      "pricing_model": "per_user_ria_crm",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners"
+    },
+    {
+      "platform": "Redtail CRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "39",
+      "mid_tier_monthly_usd": "59",
+      "upper_tier_monthly_usd": "99",
+      "pricing_model": "per_user_advisor_crm",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "growth_redtail_speak",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners"
     }
   ]
 }

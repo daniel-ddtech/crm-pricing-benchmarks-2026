@@ -52,12 +52,12 @@ Birdeye,2026-12-15,USD,299,399,449,per_location_annual_quote,1,250,yes_messaging
 HoneyBook,2026-12-15,USD,29,49,109,flat_tiers_1_2_unlimited,1,0,no,https://crmbenchmarks.com/honeybook-and-dubsado-alternatives
 Dubsado,2026-12-15,USD,35,55,95,per_brand_plus_users,1,0,no,https://crmbenchmarks.com/honeybook-and-dubsado-alternatives
 Roofr,2026-12-15,USD,0,149,349,tier_plus_per_report,1,0,no,https://crmbenchmarks.com/best-crm-for-roofers
-Service Fusion,2026-12-15,USD,220,339,552,flat_unlimited_users,1,0,addon_voice,https://crmbenchmarks.com/jobber-and-servicetitan-alternatives
+Service Fusion,2026-12-16,USD,259,399,649,flat_unlimited_users,1,0,addon_voice,https://crmbenchmarks.com/gohighlevel-vs-servicefusion
 Markate,2026-12-15,USD,40,50,100,base_plus_5_employee,1,0,basic_sms,https://crmbenchmarks.com/gohighlevel-vs-markate
 InsuredMine,2026-12-15,USD,109,118,149,per_user_plus_ams_setup,1,250,yes_insurance,https://crmbenchmarks.com/best-crm-for-insurance-agents
 BNTouch,2026-12-15,USD,165,475,950,solo_or_95_user_team,1,125,yes_mortgage,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
 Bonzo,2026-12-15,USD,150,200,750,per_seat_conversational,1,0,yes_mortgage_sms,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
-CallRail,2026-12-15,USD,50,145,215,base_plus_95_voice_assist,1,0,yes_call_tracking,https://crmbenchmarks.com/best-missed-call-text-back-software
+CallRail,2026-12-16,USD,50,145,215,base_plus_95_voice_assist,1,0,yes_call_tracking,https://crmbenchmarks.com/gohighlevel-vs-callrail
 Smith.ai,2026-12-15,USD,0,98,293,per_call_bundles_ai_or_live,1,0,yes_receptionist,https://crmbenchmarks.com/best-missed-call-text-back-software
 Freshsales,2026-12-15,USD,0,9,59,per_user_plus_freddy_ai,1,0,addon_sessions,https://crmbenchmarks.com/gohighlevel-vs-freshsales
 Intercom Fin,2026-12-15,USD,29,85,132,per_seat_plus_099_outcome,1,0,chat_and_voice_ai,https://crmbenchmarks.com/gohighlevel-vs-intercom
@@ -93,7 +93,7 @@ ManyChat,2026-12-15,USD,17,39,199,active_contact_tiers,1,0,meta_dm_and_sms_addon
 Kit (ConvertKit),2026-12-15,USD,39,79,199,subscriber_tiers,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-kit-and-flodesk
 Flodesk,2026-12-15,USD,46,99,99,flat_email_and_checkout,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-kit-and-flodesk
 Less Annoying CRM,2026-12-15,USD,15,15,15,flat_per_user_single_tier,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-less-annoying-crm
-Fergus,2026-12-15,USD,53,77,150,per_user_trade_nz_au_uk,1,0,basic_job_texts,https://crmbenchmarks.com/best-crm-for-tradies-new-zealand
+Fergus,2026-12-16,USD,53,77,150,per_user_trade_nz_au_uk,1,0,basic_job_texts,https://crmbenchmarks.com/gohighlevel-vs-fergus
 Scorpion Marketing,2026-12-15,USD,500,1500,2500,quote_12mo_agency_retainer,1,1000,managed_agency_inbox,https://crmbenchmarks.com/gohighlevel-vs-scorpion-marketing
 Pabau,2026-12-15,USD,59,104,250,quote_team_clinic_suite,1,0,metered_credits,https://crmbenchmarks.com/gohighlevel-vs-pabau
 SimplePractice,2026-12-15,USD,49,79,99,per_clinician_ehr,1,0,appointment_reminders,https://crmbenchmarks.com/gohighlevel-vs-simplepractice
@@ -143,3 +143,16 @@ Streak CRM,2026-12-16,USD,49,69,129,per_user_gmail_crm,1,0,no_third_party,https:
 Folk CRM,2026-12-16,USD,24,48,80,per_user_relationship_crm,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-streak-and-folk
 Cliniko,2026-12-16,USD,45,95,295,practitioner_bracket_allied_health,1,0,payg_sms_reminders,https://crmbenchmarks.com/gohighlevel-vs-cliniko-and-halaxy
 Halaxy,2026-12-16,USD,0,45,120,freemium_plus_credit_wallet,1,0,payg_credit_sms,https://crmbenchmarks.com/gohighlevel-vs-cliniko-and-halaxy
+Commusoft,2026-12-16,USD,250,450,750,quote_annual_per_license_6min,6,500,addon_comms,https://crmbenchmarks.com/gohighlevel-vs-commusoft
+Real Geeks,2026-12-16,USD,399,599,899,12mo_contract_plus_500_setup,2,500,addon_49_geek_ai,https://crmbenchmarks.com/gohighlevel-vs-real-geeks-and-cinc
+CINC,2026-12-16,USD,1000,1300,1800,quote_real_estate_leadgen,1,500,addon_dialer_ai,https://crmbenchmarks.com/gohighlevel-vs-real-geeks-and-cinc
+Lawmatics,2026-12-16,USD,299,499,899,quote_annual_3user_min,3,1500,sms_tier_addon,https://crmbenchmarks.com/gohighlevel-vs-lawmatics
+MyCase,2026-12-16,USD,50,100,130,per_user_legal_suite,1,0,pro_tier_sms,https://crmbenchmarks.com/gohighlevel-vs-mycase-and-filevine
+Wodify,2026-12-16,USD,99,199,299,gym_tier_plus_payments,1,0,basic_member_sms,https://crmbenchmarks.com/gohighlevel-vs-wodify-and-pushpress
+PushPress,2026-12-16,USD,0,159,229,flat_gym_plus_grow_addon,1,0,grow_crm_addon,https://crmbenchmarks.com/gohighlevel-vs-wodify-and-pushpress
+ABC Glofox,2026-12-16,USD,275,375,625,boutique_studio_tiers,1,0,overage_sms_fees,https://crmbenchmarks.com/gohighlevel-vs-glofox-and-marianatek
+WhatConverts,2026-12-16,USD,30,100,500,lead_tracking_and_agency_tiers,1,0,tracking_only,https://crmbenchmarks.com/gohighlevel-vs-whatconverts
+Chili Piper,2026-12-16,USD,23,45,3500,per_user_plus_platform_fee,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-chili-piper
+ScoreApp,2026-12-16,USD,39,99,149,scorecard_and_response_caps,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-scoreapp-and-interact
+Wealthbox,2026-12-16,USD,65,85,119,per_user_ria_crm,1,0,no_third_party,https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners
+Redtail CRM,2026-12-16,USD,39,59,99,per_user_advisor_crm,1,0,growth_redtail_speak,https://crmbenchmarks.com/best-crm-for-wealth-advisors-and-financial-planners
