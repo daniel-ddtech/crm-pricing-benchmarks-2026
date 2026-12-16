@@ -33,7 +33,7 @@ OpenPhone (Quo),2026-12-15,USD,15,23,35,per_user_plus_5_num,1,0,yes_phone_app,ht
 LMN,2026-12-15,USD,297,598,648,bundled_crew_licenses,1,797,no,https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care
 Yardbook,2026-12-15,USD,0,35,50,flat_business_tiers,1,0,business_tier,https://crmbenchmarks.com/best-crm-for-landscapers-and-lawn-care
 GorillaDesk,2026-12-15,USD,49,99,149,per_route_unlimited_office,1,0,pro_tier,https://crmbenchmarks.com/gohighlevel-vs-gorilladesk
-FieldRoutes,2026-12-15,USD,350,650,1200,active_customer_volume,1,1000,addon,https://crmbenchmarks.com/best-crm-for-pest-control
+FieldRoutes,2026-12-16,USD,350,550,900,active_customer_quote,1,500,marketing_pro_addon,https://crmbenchmarks.com/gohighlevel-vs-fieldroutes
 FieldPulse,2026-12-15,USD,89,179,299,quote_base_plus_per_user,1,250,addon,https://crmbenchmarks.com/gohighlevel-vs-fieldpulse
 SmartMoving,2026-12-15,USD,299,399,699,base_plus_seats_crew,1,0,builtin_higher_tier,https://crmbenchmarks.com/best-crm-for-moving-companies
 Supermove,2026-12-15,USD,450,750,1200,quote_per_fleet_truck,1,0,ai_addon,https://crmbenchmarks.com/best-crm-for-moving-companies
@@ -58,31 +58,31 @@ InsuredMine,2026-12-15,USD,109,118,149,per_user_plus_ams_setup,1,250,yes_insuran
 BNTouch,2026-12-15,USD,165,475,950,solo_or_95_user_team,1,125,yes_mortgage,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
 Bonzo,2026-12-15,USD,150,200,750,per_seat_conversational,1,0,yes_mortgage_sms,https://crmbenchmarks.com/best-crm-for-mortgage-brokers
 CallRail,2026-12-16,USD,50,145,215,base_plus_95_voice_assist,1,0,yes_call_tracking,https://crmbenchmarks.com/gohighlevel-vs-callrail
-Smith.ai,2026-12-15,USD,0,98,293,per_call_bundles_ai_or_live,1,0,yes_receptionist,https://crmbenchmarks.com/best-missed-call-text-back-software
-Freshsales,2026-12-15,USD,0,9,59,per_user_plus_freddy_ai,1,0,addon_sessions,https://crmbenchmarks.com/gohighlevel-vs-freshsales
+Smith.ai,2026-12-16,USD,150,300,900,per_call_bundle_ai_or_live,1,0,intake_sync_only,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
+Freshsales,2026-12-16,USD,9,39,59,per_user_annual,1,0,addon_phone,https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales
 Intercom Fin,2026-12-15,USD,29,85,132,per_seat_plus_099_outcome,1,0,chat_and_voice_ai,https://crmbenchmarks.com/gohighlevel-vs-intercom
 Vagaro,2026-12-15,USD,24,64,84,per_bookable_calendar_plus_addons,1,0,20_addon,https://crmbenchmarks.com/gohighlevel-vs-vagaro
 Ontraport,2026-12-15,USD,79,297,497,tier_plus_seats_and_contact_blocks,1,0,addon_blocks,https://crmbenchmarks.com/gohighlevel-vs-ontraport
 BoldTrail (kvCORE),2026-12-15,USD,400,500,999,quote_solo_or_team,1,0,yes_smart_campaigns,https://crmbenchmarks.com/gohighlevel-vs-boldtrail-kvcore
 Weave,2026-12-15,USD,199,348,497,base_plus_modular_bundles,1,500,yes_clinic_voip,https://crmbenchmarks.com/weave-pricing-and-alternatives
 Mailchimp,2026-12-15,USD,110,135,350,contact_tiers_10k_example,1,0,addon_credits,https://crmbenchmarks.com/gohighlevel-vs-mailchimp
-Klaviyo,2026-12-15,USD,150,195,450,active_profile_tiers_10k_example,1,0,credit_bundles,https://crmbenchmarks.com/gohighlevel-vs-klaviyo
+Klaviyo,2026-12-16,USD,30,150,700,active_profile_tiers,1,0,separate_sms_credits,https://crmbenchmarks.com/gohighlevel-vs-shopify-email-and-klaviyo
 Calendly,2026-12-15,USD,0,10,16,per_seat_annual,1,0,basic_reminders_only,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
 Acuity Scheduling,2026-12-15,USD,16,27,49,calendar_count_tiers_annual,1,0,one_way_reminders,https://crmbenchmarks.com/gohighlevel-vs-calendly-and-acuity
 Tradify,2026-12-15,USD,47,51,61,per_user_trade_app,1,0,basic_job_texts,https://crmbenchmarks.com/gohighlevel-vs-tradify
 Simpro,2026-12-15,USD,150,225,300,quote_per_user_enterprise,1,5000,addon,https://crmbenchmarks.com/gohighlevel-vs-simpro
 Brevo,2026-12-15,USD,9,18,499,email_volume_and_pro_tier,1,0,prepaid_credits,https://crmbenchmarks.com/gohighlevel-vs-brevo
-Capsule CRM,2026-12-15,USD,18,36,72,per_user_annual,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-capsule-crm
+Capsule CRM,2026-12-16,USD,18,36,54,per_user_annual_uk,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm
 Skool,2026-12-15,USD,9,99,99,per_group_plus_tx_fee,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle
 Circle.so,2026-12-15,USD,89,199,419,tier_plus_05_to_2pct_fee,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-skool-and-circle
 Teachable,2026-12-15,USD,29,69,150,course_tiers_plus_entry_fees,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-teachable
 Copper CRM,2026-12-15,USD,9,59,99,per_seat_with_contact_caps,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-copper-crm
 Nutshell CRM,2026-12-15,USD,13,42,79,per_seat_plus_marketing_addons,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-nutshell-crm
-Bitrix24,2026-12-15,USD,49,99,199,flat_user_cap_bundles,1,0,third_party_telephony,https://crmbenchmarks.com/gohighlevel-vs-bitrix24
+Bitrix24,2026-12-16,USD,49,99,199,flat_org_user_caps,1,0,addon_telephony,https://crmbenchmarks.com/gohighlevel-vs-bitrix24
 Zenoti,2026-12-15,USD,225,350,500,per_location_quote,1,2000,addon_hyperconnect,https://crmbenchmarks.com/gohighlevel-vs-zenoti
 Clio Grow / Elite,2026-12-15,USD,59,149,199,per_user_legal_suite,1,0,basic_intake,https://crmbenchmarks.com/gohighlevel-vs-clio-grow
 PandaDoc,2026-12-15,USD,19,49,65,per_seat_proposals,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-pandadoc
-Insightly,2026-12-15,USD,29,49,99,per_seat_annual_upfront,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-insightly
+Insightly CRM,2026-12-16,USD,29,49,99,per_user_annual_only,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm
 Thryv,2026-12-15,USD,99,399,799,flat_smb_bundles,1,0,yes_inbox,https://crmbenchmarks.com/gohighlevel-vs-thryv
 Lofty (Chime),2026-12-15,USD,449,700,1500,quote_solo_or_team,1,299,yes_ai_addon,https://crmbenchmarks.com/gohighlevel-vs-lofty-chime
 Lone Wolf Relationships (LionDesk),2026-12-15,USD,49,99,149,per_user_real_estate_migration,1,0,yes_sms_credits,https://crmbenchmarks.com/liondesk-alternatives-and-migration-guide
@@ -116,9 +116,9 @@ Perspective Funnels,2026-12-15,USD,59,147,297,funnel_and_lead_cap_tiers,1,0,no,h
 Instapage,2026-12-15,USD,99,199,299,traffic_cap_landing_pages,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-instapage
 Respond.io,2026-12-15,USD,79,159,279,base_plus_mac_and_seats,5,0,yes_whatsapp_and_sms,https://crmbenchmarks.com/gohighlevel-vs-respond-io
 SharpSpring (Constant Contact),2026-12-15,USD,449,899,1449,contact_tier_agency_automation,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-sharpspring-constant-contact
-Houzz Pro,2026-12-15,USD,99,199,399,per_user_plus_ad_packages,1,0,basic_client_messaging,https://crmbenchmarks.com/best-crm-for-remodelers-and-home-builders
+Houzz Pro,2026-12-16,USD,99,199,399,tier_plus_50_extra_seat,1,0,teams_front_desk,https://crmbenchmarks.com/gohighlevel-vs-houzz-pro
 JobTread,2026-12-15,USD,159,199,399,base_plus_16_to_20_user,1,0,no_marketing_sms,https://crmbenchmarks.com/best-crm-for-remodelers-and-home-builders
-Zendesk Sell,2026-12-15,USD,19,55,115,per_agent_sunset_transition,1,0,addon,https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell
+Zendesk Sell,2026-12-16,USD,19,55,115,per_agent_annual,1,0,addon_talk,https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales
 Fresha,2026-12-15,USD,20,75,150,salon_15_member_plus_20pct_new_client,1,0,addon_sms_quota,https://crmbenchmarks.com/gohighlevel-vs-setmore-and-fresha
 Setmore,2026-12-15,USD,0,5,12,per_user_scheduling,1,0,reminders_only,https://crmbenchmarks.com/gohighlevel-vs-setmore-and-fresha
 Square Appointments,2026-12-15,USD,0,49,149,per_location_plus_processing,1,0,basic_reminders,https://crmbenchmarks.com/gohighlevel-vs-square-appointments
@@ -170,13 +170,10 @@ RingCentral RingEX,2026-12-16,USD,20,25,35,per_user_annual_voip,1,0,capped_25_to
 Dialpad Connect,2026-12-16,USD,15,25,39,per_user_annual_voip,1,0,yes_local_sms,https://crmbenchmarks.com/gohighlevel-vs-ringcentral-and-dialpad
 Aircall,2026-12-16,USD,30,50,70,per_user_3_seat_min,3,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-aircall
 BookingKoala,2026-12-16,USD,27,57,197,provider_tier_bundles,1,0,basic_reminders,https://crmbenchmarks.com/gohighlevel-vs-bookingkoala
-Houzz Pro,2026-12-16,USD,99,199,399,tier_plus_50_extra_seat,1,0,teams_front_desk,https://crmbenchmarks.com/gohighlevel-vs-houzz-pro
-FieldRoutes,2026-12-16,USD,350,550,900,active_customer_quote,1,500,marketing_pro_addon,https://crmbenchmarks.com/gohighlevel-vs-fieldroutes
 SingleOps,2026-12-16,USD,200,350,500,tier_plus_office_seats,1,500,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
 Aspire Software,2026-12-16,USD,920,1300,3000,revenue_quote_unlimited_users,1,1500,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-singleops-and-aspire
 Synthflow,2026-12-16,USD,2500,2500,4500,enterprise_annual_voice_ai,1,0,voice_ai_only,https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai
 Retell AI,2026-12-16,USD,70,210,450,payg_per_minute_dev_api,1,0,voice_api_only,https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai
-Smith.ai,2026-12-16,USD,150,300,900,per_call_bundle_ai_or_live,1,0,intake_sync_only,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
 Ruby Receptionists,2026-12-16,USD,250,720,1725,per_minute_live_receptionist,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby
 Kommo (amoCRM),2026-12-16,USD,25,35,45,per_user_6mo_min,1,0,whatsapp_and_ig_native,https://crmbenchmarks.com/gohighlevel-vs-kommo
 Odoo CRM,2026-12-16,USD,0,31,61,per_user_multi_app_erp,1,0,paid_sms_credits,https://crmbenchmarks.com/gohighlevel-vs-odoo-crm
@@ -190,3 +187,15 @@ Grasshopper,2026-12-16,USD,14,25,55,flat_account_phone_lines,1,20,basic_sms_app,
 Quo (OpenPhone),2026-12-16,USD,15,23,35,per_user_annual_voip,1,0,yes_shared_sms,https://crmbenchmarks.com/gohighlevel-vs-grasshopper-and-openphone
 Cal.com,2026-12-16,USD,0,12,28,per_user_scheduling,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal
 SavvyCal,2026-12-16,USD,10,17,20,per_user_scheduling,1,0,no,https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal
+FluentCRM,2026-12-16,USD,11,21,42,wp_plugin_plus_host_smtp,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-wix-and-wordpress-crm-stack
+Wix Business,2026-12-16,USD,29,39,159,per_site_annual_web,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-wix-and-wordpress-crm-stack
+Procore,2026-12-16,USD,1250,2500,6600,acv_quote_unlimited_users,1,5000,no,https://crmbenchmarks.com/gohighlevel-vs-procore-and-coconstruct
+CoConstruct,2026-12-16,USD,199,399,599,active_project_tiers,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-procore-and-coconstruct
+SugarCRM,2026-12-16,USD,59,85,135,per_user_15_seat_min,15,2000,addon_sugar_market,https://crmbenchmarks.com/gohighlevel-vs-sugarcrm-and-vtiger
+Vtiger CRM,2026-12-16,USD,12,30,50,per_user_annual,1,0,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-sugarcrm-and-vtiger
+Nimble CRM,2026-12-16,USD,25,30,36,per_user_social_crm,1,0,no_third_party,https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm
+Reapit Foundations,2026-12-16,USD,159,200,280,per_user_quote_uk,1,1000,addon_comms,https://crmbenchmarks.com/best-crm-for-estate-agents-uk
+Agentbox (Reapit Sales),2026-12-16,USD,140,180,224,per_user_quote_au,1,500,addon_sms,https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia
+MRI VaultRE,2026-12-16,USD,140,180,224,per_user_quote_au,1,500,addon_sms,https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia
+BuildOps,2026-12-16,USD,250,350,500,per_tech_commercial_quote,5,3000,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade
+ServiceTrade,2026-12-16,USD,120,200,320,per_tech_commercial_quote,3,2000,addon_sms,https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade

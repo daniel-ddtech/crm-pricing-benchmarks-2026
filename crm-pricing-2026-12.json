@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 191,
+  "platformCount": 200,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -449,16 +449,16 @@
     },
     {
       "platform": "FieldRoutes",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "350",
-      "mid_tier_monthly_usd": "650",
-      "upper_tier_monthly_usd": "1200",
-      "pricing_model": "active_customer_volume",
+      "mid_tier_monthly_usd": "550",
+      "upper_tier_monthly_usd": "900",
+      "pricing_model": "active_customer_quote",
       "seat_minimum": "1",
-      "mandatory_onboarding_usd": "1000",
-      "native_2way_sms": "addon",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-pest-control"
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "marketing_pro_addon",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-fieldroutes"
     },
     {
       "platform": "FieldPulse",
@@ -774,29 +774,29 @@
     },
     {
       "platform": "Smith.ai",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
-      "entry_tier_monthly_usd": "0",
-      "mid_tier_monthly_usd": "98",
-      "upper_tier_monthly_usd": "293",
-      "pricing_model": "per_call_bundles_ai_or_live",
+      "entry_tier_monthly_usd": "150",
+      "mid_tier_monthly_usd": "300",
+      "upper_tier_monthly_usd": "900",
+      "pricing_model": "per_call_bundle_ai_or_live",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "yes_receptionist",
-      "guide_url": "https://crmbenchmarks.com/best-missed-call-text-back-software"
+      "native_2way_sms": "intake_sync_only",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby"
     },
     {
       "platform": "Freshsales",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
-      "entry_tier_monthly_usd": "0",
-      "mid_tier_monthly_usd": "9",
+      "entry_tier_monthly_usd": "9",
+      "mid_tier_monthly_usd": "39",
       "upper_tier_monthly_usd": "59",
-      "pricing_model": "per_user_plus_freddy_ai",
+      "pricing_model": "per_user_annual",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "addon_sessions",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-freshsales"
+      "native_2way_sms": "addon_phone",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales"
     },
     {
       "platform": "Intercom Fin",
@@ -878,16 +878,16 @@
     },
     {
       "platform": "Klaviyo",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
-      "entry_tier_monthly_usd": "150",
-      "mid_tier_monthly_usd": "195",
-      "upper_tier_monthly_usd": "450",
-      "pricing_model": "active_profile_tiers_10k_example",
+      "entry_tier_monthly_usd": "30",
+      "mid_tier_monthly_usd": "150",
+      "upper_tier_monthly_usd": "700",
+      "pricing_model": "active_profile_tiers",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "credit_bundles",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-klaviyo"
+      "native_2way_sms": "separate_sms_credits",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-shopify-email-and-klaviyo"
     },
     {
       "platform": "Calendly",
@@ -956,16 +956,16 @@
     },
     {
       "platform": "Capsule CRM",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "18",
       "mid_tier_monthly_usd": "36",
-      "upper_tier_monthly_usd": "72",
-      "pricing_model": "per_user_annual",
+      "upper_tier_monthly_usd": "54",
+      "pricing_model": "per_user_annual_uk",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "no_third_party",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-capsule-crm"
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm"
     },
     {
       "platform": "Skool",
@@ -1034,15 +1034,15 @@
     },
     {
       "platform": "Bitrix24",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "49",
       "mid_tier_monthly_usd": "99",
       "upper_tier_monthly_usd": "199",
-      "pricing_model": "flat_user_cap_bundles",
+      "pricing_model": "flat_org_user_caps",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "third_party_telephony",
+      "native_2way_sms": "addon_telephony",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-bitrix24"
     },
     {
@@ -1085,17 +1085,17 @@
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-pandadoc"
     },
     {
-      "platform": "Insightly",
-      "verified_date": "2026-12-15",
+      "platform": "Insightly CRM",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "29",
       "mid_tier_monthly_usd": "49",
       "upper_tier_monthly_usd": "99",
-      "pricing_model": "per_seat_annual_upfront",
+      "pricing_model": "per_user_annual_only",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "addon",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-insightly"
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm"
     },
     {
       "platform": "Thryv",
@@ -1528,16 +1528,16 @@
     },
     {
       "platform": "Houzz Pro",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "99",
       "mid_tier_monthly_usd": "199",
       "upper_tier_monthly_usd": "399",
-      "pricing_model": "per_user_plus_ad_packages",
+      "pricing_model": "tier_plus_50_extra_seat",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "basic_client_messaging",
-      "guide_url": "https://crmbenchmarks.com/best-crm-for-remodelers-and-home-builders"
+      "native_2way_sms": "teams_front_desk",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-houzz-pro"
     },
     {
       "platform": "JobTread",
@@ -1554,16 +1554,16 @@
     },
     {
       "platform": "Zendesk Sell",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-16",
       "currency": "USD",
       "entry_tier_monthly_usd": "19",
       "mid_tier_monthly_usd": "55",
       "upper_tier_monthly_usd": "115",
-      "pricing_model": "per_agent_sunset_transition",
+      "pricing_model": "per_agent_annual",
       "seat_minimum": "1",
       "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "addon",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell"
+      "native_2way_sms": "addon_talk",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-zendesk-sell-and-freshsales"
     },
     {
       "platform": "Fresha",
@@ -2229,32 +2229,6 @@
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-bookingkoala"
     },
     {
-      "platform": "Houzz Pro",
-      "verified_date": "2026-12-16",
-      "currency": "USD",
-      "entry_tier_monthly_usd": "99",
-      "mid_tier_monthly_usd": "199",
-      "upper_tier_monthly_usd": "399",
-      "pricing_model": "tier_plus_50_extra_seat",
-      "seat_minimum": "1",
-      "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "teams_front_desk",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-houzz-pro"
-    },
-    {
-      "platform": "FieldRoutes",
-      "verified_date": "2026-12-16",
-      "currency": "USD",
-      "entry_tier_monthly_usd": "350",
-      "mid_tier_monthly_usd": "550",
-      "upper_tier_monthly_usd": "900",
-      "pricing_model": "active_customer_quote",
-      "seat_minimum": "1",
-      "mandatory_onboarding_usd": "500",
-      "native_2way_sms": "marketing_pro_addon",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-fieldroutes"
-    },
-    {
       "platform": "SingleOps",
       "verified_date": "2026-12-16",
       "currency": "USD",
@@ -2305,19 +2279,6 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "voice_api_only",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-synthflow-and-retell-ai"
-    },
-    {
-      "platform": "Smith.ai",
-      "verified_date": "2026-12-16",
-      "currency": "USD",
-      "entry_tier_monthly_usd": "150",
-      "mid_tier_monthly_usd": "300",
-      "upper_tier_monthly_usd": "900",
-      "pricing_model": "per_call_bundle_ai_or_live",
-      "seat_minimum": "1",
-      "mandatory_onboarding_usd": "0",
-      "native_2way_sms": "intake_sync_only",
-      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-smith-ai-and-ruby"
     },
     {
       "platform": "Ruby Receptionists",
@@ -2487,6 +2448,162 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "no",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-cal-com-and-savvycal"
+    },
+    {
+      "platform": "FluentCRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "11",
+      "mid_tier_monthly_usd": "21",
+      "upper_tier_monthly_usd": "42",
+      "pricing_model": "wp_plugin_plus_host_smtp",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-wix-and-wordpress-crm-stack"
+    },
+    {
+      "platform": "Wix Business",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "29",
+      "mid_tier_monthly_usd": "39",
+      "upper_tier_monthly_usd": "159",
+      "pricing_model": "per_site_annual_web",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-wix-and-wordpress-crm-stack"
+    },
+    {
+      "platform": "Procore",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "1250",
+      "mid_tier_monthly_usd": "2500",
+      "upper_tier_monthly_usd": "6600",
+      "pricing_model": "acv_quote_unlimited_users",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "5000",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-procore-and-coconstruct"
+    },
+    {
+      "platform": "CoConstruct",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "199",
+      "mid_tier_monthly_usd": "399",
+      "upper_tier_monthly_usd": "599",
+      "pricing_model": "active_project_tiers",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-procore-and-coconstruct"
+    },
+    {
+      "platform": "SugarCRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "59",
+      "mid_tier_monthly_usd": "85",
+      "upper_tier_monthly_usd": "135",
+      "pricing_model": "per_user_15_seat_min",
+      "seat_minimum": "15",
+      "mandatory_onboarding_usd": "2000",
+      "native_2way_sms": "addon_sugar_market",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-sugarcrm-and-vtiger"
+    },
+    {
+      "platform": "Vtiger CRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "12",
+      "mid_tier_monthly_usd": "30",
+      "upper_tier_monthly_usd": "50",
+      "pricing_model": "per_user_annual",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-sugarcrm-and-vtiger"
+    },
+    {
+      "platform": "Nimble CRM",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "25",
+      "mid_tier_monthly_usd": "30",
+      "upper_tier_monthly_usd": "36",
+      "pricing_model": "per_user_social_crm",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no_third_party",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-insightly-and-capsule-crm"
+    },
+    {
+      "platform": "Reapit Foundations",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "159",
+      "mid_tier_monthly_usd": "200",
+      "upper_tier_monthly_usd": "280",
+      "pricing_model": "per_user_quote_uk",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "1000",
+      "native_2way_sms": "addon_comms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-estate-agents-uk"
+    },
+    {
+      "platform": "Agentbox (Reapit Sales)",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "140",
+      "mid_tier_monthly_usd": "180",
+      "upper_tier_monthly_usd": "224",
+      "pricing_model": "per_user_quote_au",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia"
+    },
+    {
+      "platform": "MRI VaultRE",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "140",
+      "mid_tier_monthly_usd": "180",
+      "upper_tier_monthly_usd": "224",
+      "pricing_model": "per_user_quote_au",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "500",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-real-estate-agencies-australia"
+    },
+    {
+      "platform": "BuildOps",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "250",
+      "mid_tier_monthly_usd": "350",
+      "upper_tier_monthly_usd": "500",
+      "pricing_model": "per_tech_commercial_quote",
+      "seat_minimum": "5",
+      "mandatory_onboarding_usd": "3000",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade"
+    },
+    {
+      "platform": "ServiceTrade",
+      "verified_date": "2026-12-16",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "120",
+      "mid_tier_monthly_usd": "200",
+      "upper_tier_monthly_usd": "320",
+      "pricing_model": "per_tech_commercial_quote",
+      "seat_minimum": "3",
+      "mandatory_onboarding_usd": "2000",
+      "native_2way_sms": "addon_sms",
+      "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade"
     }
   ]
 }
