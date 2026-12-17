@@ -3,10 +3,32 @@
 Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 17, 2026** (USD) — covering **215 CRM & field-service platforms** and **296 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- **[215-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 296-Guide Catalog](https://crmbenchmarks.com/catalog)
-- [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
-- [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
+- **[215-Platform Interactive CRM Pricing Database & 2026 Study](https://crmbenchmarks.com/database)** (live Year-1 switch savings comparator, setup-fee audit & CSV/JSON filters)
+- **[2026 Global 15-Platform CRM Cost Comparison](https://crmbenchmarks.com/crm-cost-comparison-2026)** · **[CRM Implementation & Setup Fee Audit](https://crmbenchmarks.com/crm-implementation-cost)**
+- **[CRM Software Comparison Chart Hub](https://crmbenchmarks.com/comparisons)** · **[GoHighLevel Reputation & Yext Pricing](https://crmbenchmarks.com/gohighlevel-reputation-management-pricing)** · **[GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta)**
+- [Complete 296-Guide Catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt (Top 30 Benchmarks)](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt) · [RSS 2.0 Feed](https://crmbenchmarks.com/feed.xml)
+
+## Key Findings — 2026 CRM Pricing Benchmark Study (n = 215 Platforms)
+
+Auditing 215 published B2B CRM, marketing automation, legal, clinic, real estate, and field-service rate cards in **December 2026** surfaces four recurring total-cost traps:
+
+- **Per-seat vs. flat-rate split:** **70 platforms (33%)** bill per user or per technician, whereas only **27 platforms (13%)** offer flat-rate / unlimited-seat tiers. The **median 5-user mid-tier monthly bill is $199/month ($2,388/year)** before SMS, funnels, or onboarding fees.
+- **Mandatory upfront setup fees:** **33 platforms (15%)** enforce mandatory onboarding or implementation charges ranging from **$250 to $5,000+** (**$500 median**), and **33 vendors (15%)** gate real pricing behind sales-only quotes.
+- **Native 2-way SMS gap:** Only **28 of 215 platforms (13%)** include built-in 2-way SMS texting without paid VoIP or Twilio/Zapier middleware.
+- **Flat-rate benchmark baseline:** GoHighLevel Starter bills **$97/mo flat** (unlimited users & contacts, `$0` mandatory setup; ~$112–$142/mo incl. LC Phone SMS/email usage), saving 5-user SMBs **$1,500 to $20,000+/year** vs. per-seat and mandatory-setup incumbents.
+
+### Top 8 Highest Mandatory CRM Onboarding & Setup Fees (December 2026, USD)
+
+| Platform | Mandatory Setup | 5-User Monthly Est. | Year-1 Est. (incl. Setup) | Deep-Dive Guide |
+|---|---:|---:|---:|---|
+| **ServiceTitan** | $5,000+ | $1,600/mo | $24,200/yr | [ServiceTitan Small-Shop Cost](https://crmbenchmarks.com/servicetitan-pricing-real-cost-small-contractors) |
+| **Simpro** | $5,000+ | $225/mo | $7,700/yr | [Simpro Pricing & Alternatives](https://crmbenchmarks.com/simpro-pricing-and-alternatives) |
+| **Procore** | $5,000+ | $2,500/mo | $35,000/yr | [GoHighLevel vs Procore & CoConstruct](https://crmbenchmarks.com/gohighlevel-vs-procore-and-coconstruct) |
+| **BuildOps** | $3,000+ | $350/mo | $7,200/yr | [GoHighLevel vs BuildOps & ServiceTrade](https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade) |
+| **Zenoti** | $2,000+ | $350/mo | $6,200/yr | [Zenoti Pricing & Alternatives](https://crmbenchmarks.com/zenoti-pricing-and-alternatives) |
+| **SugarCRM** | $2,000+ | $1,275/mo (15-seat min) | $17,300/yr | [GoHighLevel vs SugarCRM & Vtiger](https://crmbenchmarks.com/gohighlevel-vs-sugarcrm-and-vtiger) |
+| **ServiceTrade** | $2,000+ | $200/mo | $4,400/yr | [GoHighLevel vs BuildOps & ServiceTrade](https://crmbenchmarks.com/gohighlevel-vs-buildops-and-servicetrade) |
+| **HubSpot Marketing Hub Pro** | $1,500–$3,000+ | $800/mo | $11,100–$12,600+/yr | [GoHighLevel vs HubSpot](https://crmbenchmarks.com/gohighlevel-vs-hubspot) |
 
 ## Machine-Readable Data Files
 
