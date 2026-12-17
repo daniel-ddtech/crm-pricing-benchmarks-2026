@@ -1,10 +1,10 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 16, 2026** (USD) — covering **215 CRM & field-service platforms** and **285 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 17, 2026** (USD) — covering **215 CRM & field-service platforms** and **291 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
 - **[215-Platform Interactive CRM Pricing Database](https://crmbenchmarks.com/database)** (searchable/filterable table of flat vs. per-seat pricing, SMS & setup fees)
-- [Complete 285-Guide Catalog](https://crmbenchmarks.com/catalog)
+- [Complete 291-Guide Catalog](https://crmbenchmarks.com/catalog)
 - [LLMs.txt Machine-Readable Index](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt)
 - [RSS 2.0 Updates Feed](https://crmbenchmarks.com/feed.xml) · [Methodology & Disclosure](https://crmbenchmarks.com/methodology)
 
@@ -236,9 +236,10 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 
 ---
 
-## Complete Directory of 285 Verified Guides
+## Complete Directory of 291 Verified Guides
 
 ### Pricing & Hidden Usage Fees ([Pricing Hub](https://crmbenchmarks.com/pricing))
+- [CRM Implementation Cost (2026)](https://crmbenchmarks.com/crm-implementation-cost) — Verified mandatory CRM onboarding, migration & setup fees ($500 to $15,000+) across HubSpot, Salesforce, ServiceTitan & Keap vs $0 setup GoHighLevel.
 - [CRM Software Cost: Per-User vs Flat-Rate](https://crmbenchmarks.com/crm-cost-per-user-vs-flat-rate-pricing) — Real Year-1 CRM cost math for 1, 5, 10, and 25 users across per-seat CRMs (HubSpot, Salesforce, monday) vs flat-rate GoHighLevel.
 - [GoHighLevel Reputation & Reviews Pricing](https://crmbenchmarks.com/gohighlevel-reputation-management-pricing) — Compare GoHighLevel's built-in Google review automation ($97/mo) and optional $30/mo Yext Listings add-on against Podium ($399–$599) and Birdeye ($299–$449).
 - [GoHighLevel Snapshots Pricing & Guide](https://crmbenchmarks.com/gohighlevel-snapshots-pricing-and-setup) — What GoHighLevel Snapshots include for $0 on Starter/Unlimited vs when paying $197–$997 for third-party niche snapshots is actually worth it.
@@ -344,6 +345,11 @@ Maintained alongside the interactive cost calculator, searchable database, and f
 - [Best White-Label Agency CRM](https://crmbenchmarks.com/best-white-label-crm-for-marketing-agencies) — Real unit economics for agencies reselling white-label CRM & automation across 5 to 50 clients.
 
 ### Head-to-Head Comparisons & Switcher Guides ([Comparisons Hub](https://crmbenchmarks.com/comparisons))
+- [Simpro Pricing & Alternatives (2026)](https://crmbenchmarks.com/simpro-pricing-and-alternatives) — Verified Simpro 2026 pricing (quote-only per-user + $3k–$10k+ mandatory rollout in AU/UK/US) vs Tradify, ServiceM8 & $97/mo GoHighLevel.
+- [FieldRoutes Pricing & Alternatives (2026)](https://crmbenchmarks.com/fieldroutes-pricing-and-alternatives) — Verified FieldRoutes 2026 pricing (~$350–$900+/mo by active customer blocks + $1k–$5k setup) vs GorillaDesk + $97/mo GoHighLevel.
+- [Sierra Interactive Pricing & Alternatives (2026)](https://crmbenchmarks.com/sierra-interactive-pricing-and-alternatives) — Verified Sierra Interactive 2026 pricing ($359.95–$724.95/mo + $500 setup, $75–$100 extra seats & $199 AI) vs $97/mo GoHighLevel + IDX.
+- [NexHealth Pricing & Alternatives (2026)](https://crmbenchmarks.com/nexhealth-pricing-and-alternatives) — Verified NexHealth 2026 pricing (~$350–$900/loc/mo + $500–$3,000 setup & payment fees) vs GoHighLevel Starter ($97/mo) or HIPAA ($394/mo).
+- [Thryv Pricing & Alternatives (2026)](https://crmbenchmarks.com/thryv-pricing-and-alternatives) — Verified Thryv 2026 pricing ($99 Starter, $399 Signature, $646–$1,400+ stacked centers & 6–12 mo terms) vs $97/mo flat GoHighLevel.
 - [Zenoti Pricing & Alternatives (2026)](https://crmbenchmarks.com/zenoti-pricing-and-alternatives) — Real Zenoti total costs (~$300–$600+/loc, $1k–$5k setup per center & 60-day auto-renewal clauses) vs $97/mo flat GoHighLevel (3 locations).
 - [Lawmatics Pricing & Alternatives (2026)](https://crmbenchmarks.com/lawmatics-pricing-and-alternatives) — Real Lawmatics total cost (mandatory 3-user floor, 500-contact/10-workflow Essential caps & $500–$1,500+ setup) vs $97/mo flat GoHighLevel.
 - [Buildertrend Pricing & Alternatives (2026)](https://crmbenchmarks.com/buildertrend-pricing-and-alternatives) — Real Buildertrend tier math ($399–$1,099+/mo, $8k–$12k+/yr, no free trial & CRM gated to Complete) vs $97/mo flat GoHighLevel.
