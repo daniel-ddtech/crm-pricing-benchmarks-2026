@@ -1,20 +1,20 @@
 # 2026 CRM & Marketing Automation Pricing Benchmarks (Open Dataset)
 
-Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 17, 2026** (USD) — covering **215 CRM & field-service platforms** and **296 verified total-cost guides**.
+Open, date-stamped dataset of published B2B CRM pricing tiers, per-seat minimums, mandatory onboarding fees, and messaging/telephony usage rates verified as of **December 17, 2026** (USD) — covering **216 CRM & field-service platforms** and **296 verified total-cost guides**.
 
 Maintained alongside the interactive cost calculator, searchable database, and full guides at **[crmbenchmarks.com](https://crmbenchmarks.com/)**:
-- **[215-Platform Interactive CRM Pricing Database & 2026 Study](https://crmbenchmarks.com/database)** (live Year-1 switch savings comparator, setup-fee audit & CSV/JSON filters)
+- **[216-Platform Interactive CRM Pricing Database & 2026 Study](https://crmbenchmarks.com/database)** (live Year-1 switch savings comparator, setup-fee audit & CSV/JSON filters)
 - **[2026 Global 15-Platform CRM Cost Comparison](https://crmbenchmarks.com/crm-cost-comparison-2026)** · **[CRM Implementation & Setup Fee Audit](https://crmbenchmarks.com/crm-implementation-cost)**
 - **[CRM Software Comparison Chart Hub](https://crmbenchmarks.com/comparisons)** · **[GoHighLevel Reputation & Yext Pricing](https://crmbenchmarks.com/gohighlevel-reputation-management-pricing)** · **[GoHighLevel vs Vendasta](https://crmbenchmarks.com/gohighlevel-vs-vendasta)**
 - [Complete 296-Guide Catalog](https://crmbenchmarks.com/catalog) · [LLMs.txt (Top 30 Benchmarks)](https://crmbenchmarks.com/llms.txt) · [Full Corpus (llms-full.txt)](https://crmbenchmarks.com/llms-full.txt) · [RSS 2.0 Feed](https://crmbenchmarks.com/feed.xml)
 
-## Key Findings — 2026 CRM Pricing Benchmark Study (n = 215 Platforms)
+## Key Findings — 2026 CRM Pricing Benchmark Study (n = 216 Platforms)
 
-Auditing 215 published B2B CRM, marketing automation, legal, clinic, real estate, and field-service rate cards in **December 2026** surfaces four recurring total-cost traps:
+Auditing 216 published B2B CRM, marketing automation, legal, clinic, real estate, and field-service rate cards in **December 2026** surfaces four recurring total-cost traps:
 
-- **Per-seat vs. flat-rate split:** **70 platforms (33%)** bill per user or per technician, whereas only **27 platforms (13%)** offer flat-rate / unlimited-seat tiers. The **median 5-user mid-tier monthly bill is $199/month ($2,388/year)** before SMS, funnels, or onboarding fees.
+- **Per-seat vs. flat-rate split:** **70 platforms (32%)** bill per user or per technician, whereas only **28 platforms (13%)** offer flat-rate / unlimited-seat tiers. The **median 5-user mid-tier monthly bill is $199/month ($2,388/year)** before SMS, funnels, or onboarding fees.
 - **Mandatory upfront setup fees:** **33 platforms (15%)** enforce mandatory onboarding or implementation charges ranging from **$250 to $5,000+** (**$500 median**), and **33 vendors (15%)** gate real pricing behind sales-only quotes.
-- **Native 2-way SMS gap:** Only **28 of 215 platforms (13%)** include built-in 2-way SMS texting without paid VoIP or Twilio/Zapier middleware.
+- **Native 2-way SMS gap:** Only **28 of 216 platforms (13%)** include built-in 2-way SMS texting without paid VoIP or Twilio/Zapier middleware.
 - **Flat-rate benchmark baseline:** GoHighLevel Starter bills **$97/mo flat** (unlimited users & contacts, `$0` mandatory setup; ~$112–$142/mo incl. LC Phone SMS/email usage), saving 5-user SMBs **$1,500 to $20,000+/year** vs. per-seat and mandatory-setup incumbents.
 
 ### Top 8 Highest Mandatory CRM Onboarding & Setup Fees (December 2026, USD)
@@ -32,11 +32,11 @@ Auditing 215 published B2B CRM, marketing automation, legal, clinic, real estate
 
 ## Machine-Readable Data Files
 
-- `crm-pricing-2026-12.csv` — CSV of 215 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
-- `crm-pricing-2026-12.json` — Structured JSON export of the same 215-platform dataset.
+- `crm-pricing-2026-12.csv` — CSV of 216 verified CRM platforms (base tiers, seat minimums, mandatory onboarding fees, SMS support, canonical guide URLs).
+- `crm-pricing-2026-12.json` — Structured JSON export of the same 216-platform dataset.
 - `ghl-usage-fees-2026-12.csv` — Published GoHighLevel LC Phone, LC Email, A2P 10DLC, and AI Employee fee schedule.
 
-## All 215 Verified CRM Platforms (December 2026, USD)
+## All 216 Verified CRM Platforms (December 2026, USD)
 
 | Platform | Entry Tier | Mid Tier | Upper Tier | Pricing Model & Setup Fees | Deep-Dive Benchmark |
 |---|---:|---:|---:|---|---|
@@ -255,6 +255,7 @@ Auditing 215 published B2B CRM, marketing automation, legal, clinic, real estate
 | **Clay.com** | $185/mo | $495/mo | $800/mo | `action_and_data_credits` (min 1 seat, $0 setup) | [GoHighLevel vs Clay & n8n (2026)](https://crmbenchmarks.com/gohighlevel-vs-clay-and-n8n) |
 | **Smartlead** | $39/mo | $94/mo | $174/mo | `cold_email_volume_tiers` (min 1 seat, $0 setup) | [GoHighLevel vs Smartlead & HeyReach](https://crmbenchmarks.com/gohighlevel-vs-smartlead-and-heyreach) |
 | **HeyReach** | $79/mo | $395/mo | $999/mo | `per_linkedin_sender` (min 1 seat, $0 setup) | [GoHighLevel vs Smartlead & HeyReach](https://crmbenchmarks.com/gohighlevel-vs-smartlead-and-heyreach) |
+| **ToolBerry** | $0/mo | $99/mo | $417/mo | `flat_unlimited_users` (min 1 seat, $0 setup; vendor-verified Dec 17) | [Best Contractor CRM (2026)](https://crmbenchmarks.com/best-crm-for-contractors) |
 
 ---
 

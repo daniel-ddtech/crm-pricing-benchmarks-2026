@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "currency": "USD",
   "source": "https://crmbenchmarks.com/database",
   "llmsIndex": "https://crmbenchmarks.com/llms.txt",
-  "platformCount": 215,
+  "platformCount": 216,
   "platforms": [
     {
       "platform": "GoHighLevel",
@@ -2799,6 +2799,19 @@
       "mandatory_onboarding_usd": "0",
       "native_2way_sms": "no",
       "guide_url": "https://crmbenchmarks.com/gohighlevel-vs-smartlead-and-heyreach"
+    },
+    {
+      "platform": "ToolBerry",
+      "verified_date": "2026-12-17",
+      "currency": "USD",
+      "entry_tier_monthly_usd": "0",
+      "mid_tier_monthly_usd": "99",
+      "upper_tier_monthly_usd": "417",
+      "pricing_model": "flat_unlimited_users",
+      "seat_minimum": "1",
+      "mandatory_onboarding_usd": "0",
+      "native_2way_sms": "no",
+      "guide_url": "https://crmbenchmarks.com/best-crm-for-contractors"
     }
   ]
 }
